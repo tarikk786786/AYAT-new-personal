@@ -1,5 +1,7 @@
 # AYAT — instructions for Claude Code
 
+**Current architecture:** Mark-LVIII is the sole intended application base. Read @docs/MARK_MIGRATION.md, @docs/SAME_APP_INTEGRATION.md and @docs/BRANDING.md before implementing any milestone; it overrides obsolete source layout and upstream decisions in older exported prompts. Keep one Qt main thread, one existing session loop and one policy-gated tool dispatch. Do not claim a source checkout is a working baseline.
+
 This is the single canonical AYAT-new-personal repository. Read @AGENTS.md and the following documents before making changes:
 - PRD.md (authoritative product contract; read the complete file at first onboarding)
 - docs/IMPLEMENTATION_PLAYBOOK.md (milestones and required tests)
