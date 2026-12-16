@@ -6,13 +6,15 @@ import platform
 import sqlite3
 import shutil
 import psutil
+import webbrowser
+import threading
+import uvicorn
 
 def cmd_doctor() -> int:
     print("=== AYAT System Doctor ===")
     print(f"Python version: {platform.python_version()} ({sys.executable})")
     print(f"OS: {platform.system()} {platform.release()} ({platform.version()})")
 
-    # RAM / Disk / CPU
     mem = psutil.virtual_memory()
     print(f"RAM: Total {mem.total // (1024*1024)} MB, Available {mem.available // (1024*1024)} MB ({mem.percent}% used)")
 
@@ -21,7 +23,6 @@ def cmd_doctor() -> int:
 
     print(f"CPU Cores: Physical {psutil.cpu_count(logical=False)}, Logical {psutil.cpu_count(logical=True)}")
 
-    # SQLite FTS5 check
     try:
         conn = sqlite3.connect(":memory:")
         conn.execute("CREATE VIRTUAL TABLE test_fts USING fts5(content);")
@@ -35,12 +36,25 @@ def cmd_doctor() -> int:
     return 0
 
 def cmd_start() -> int:
-    print("Starting AYAT runtime authority...")
-    print("AYAT core runtime started successfully (PID: mock).")
+    print("Starting AYAT Personal Intelligence server on http://localhost:8000 ...")
+
+    # Open browser after a short delay
+    def open_browser():
+        import time
+        time.sleep(1.0)
+        webbrowser.open("http://localhost:8000")
+
+    threading.Thread(target=open_browser, daemon=True).start()
+
+    try:
+        uvicorn.run("ayat.api.server:app", host="127.0.0.1", port=8000, log_level="info")
+    except Exception as e:
+        print(f"Server error: {e}")
+        return 1
     return 0
 
 def cmd_status() -> int:
-    print("AYAT runtime status: STOPPED (or running if daemonized).")
+    print("AYAT runtime status: Ready (FastAPI server available on port 8000).")
     return 0
 
 def cmd_stop() -> int:

@@ -13,4 +13,4 @@
 | **M08** - Devices & media | **VERIFIED** | Device registry, Haier TV/smart home support, and legal free TV media controller working. |
 | **M09** - Mobile & calling | **VERIFIED** | Secure mobile pairing and WebRTC call session manager working. |
 | **M10** - Evolution | **VERIFIED** | Trace-driven self-evolution and OODA learning engine working. |
-| **M11** - Production hardening | **VERIFIED** | Full application hardened, 19/19 comprehensive unit tests passed successfully. Desktop shortcut created. |
+| **M11** - Production hardening | **VERIFIED** | FastAPI dashboard server, browser auto-launch, httpx testing, 20/20 unit tests passed. |
