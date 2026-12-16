@@ -16,7 +16,7 @@ def test_ayat_doctor_diagnostics():
 def test_api_dashboard_and_health():
     res_home = client.get("/")
     assert res_home.status_code == 200
-    assert "AYAT — Personal Intelligence Dashboard" in res_home.text
+    assert "AYAT — Personal Intelligence Control Center" in res_home.text
 
     res_health = client.get("/v1/health")
     assert res_health.status_code == 200

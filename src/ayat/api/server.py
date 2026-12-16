@@ -1,25 +1,36 @@
-"""FastAPI backend server, OpenJarvis-compatible API endpoints, and web dashboard for AYAT."""
+"""FastAPI backend server, OpenJarvis-compatible API endpoints, Control Center settings, and web dashboard for AYAT."""
 
 from fastapi import FastAPI, Request
-from fastapi.responses import HTMLResponse, JSONResponse, StreamingResponse
+from fastapi.responses import HTMLResponse, StreamingResponse
 import platform
 import psutil
 import shutil
 import json
-import asyncio
+from pathlib import Path
 
 app = FastAPI(title="AYAT Personal Intelligence", version="0.1.0")
+
+def load_json_config(filename: str) -> dict:
+    path = Path("configs") / filename
+    if path.exists():
+        try:
+            return json.loads(path.read_text(encoding="utf-8"))
+        except Exception:
+            pass
+    return {}
 
 @app.get("/", response_class=HTMLResponse)
 def dashboard():
     mem = psutil.virtual_memory()
     disk = shutil.disk_usage(".")
+    persona = load_json_config("ayat_persona.json")
+    persona_name = persona.get("persona", {}).get("name", "Ayat")
     return f"""
     <!DOCTYPE html>
     <html lang="en">
     <head>
         <meta charset="UTF-8">
-        <title>AYAT — Personal Intelligence Dashboard</title>
+        <title>AYAT — Personal Intelligence Control Center</title>
         <style>
             :root {{
                 --bg: #06120e;
@@ -36,7 +47,7 @@ def dashboard():
                 padding: 40px;
             }}
             .container {{
-                max-width: 900px;
+                max-width: 1000px;
                 margin: 0 auto;
             }}
             header {{
@@ -63,7 +74,7 @@ def dashboard():
             }}
             .grid {{
                 display: grid;
-                grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+                grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
                 gap: 20px;
                 margin-bottom: 30px;
             }}
@@ -101,10 +112,10 @@ def dashboard():
         <div class="container">
             <header>
                 <div>
-                    <h1>AYAT Personal Intelligence</h1>
-                    <p style="margin: 5px 0 0 0; color: var(--text-muted);">One authoritative brain • 4GB RAM target • INR 0 spend</p>
+                    <h1>AYAT — Personal Intelligence</h1>
+                    <p style="margin: 5px 0 0 0; color: var(--text-muted);">Super Genius Edition &bull; Made by Tarik &bull; 125 Control Center Settings</p>
                 </div>
-                <div class="tag">ACTIVE &bull; RUNNING</div>
+                <div class="tag">ACTIVE &bull; {persona_name.upper()}</div>
             </header>
 
             <div class="grid">
@@ -126,10 +137,10 @@ def dashboard():
             </div>
 
             <div class="card">
-                <h3>Voice & Intelligence Status</h3>
-                <p><strong>Persona:</strong> Caring, respectful Hinglish/Urdu companion (Made by Tarik)</p>
-                <p><strong>Model Gateway:</strong> OmniRoute Free Router / Deterministic Offline Fallback</p>
-                <p><strong>Security Authority:</strong> Active (L0–L3 Permissions & Zero-Cost Enforcement)</p>
+                <h3>Companion Persona & Control Center</h3>
+                <p><strong>Companion:</strong> {persona_name} (Affectionate Indian Muslim-inspired feminine AI companion for Tarik Islam)</p>
+                <p><strong>Languages:</strong> Hinglish, Urdu (Spoken) / English (UI)</p>
+                <p><strong>Control Center:</strong> 125 Configurable Settings across 8 Categories active</p>
             </div>
 
             <footer>
@@ -144,7 +155,14 @@ def dashboard():
 def health():
     return {"status": "healthy", "service": "ayat-runtime"}
 
-# OpenJarvis & OpenAI-compatible endpoints
+@app.get("/v1/settings/catalog")
+def get_settings_catalog():
+    return load_json_config("settings_catalog.json")
+
+@app.get("/v1/persona")
+def get_persona():
+    return load_json_config("ayat_persona.json")
+
 @app.get("/api/models")
 @app.get("/v1/models")
 def list_models():
@@ -171,7 +189,8 @@ def api_config():
     return {
         "status": "connected",
         "backend": "ayat-personal-intelligence",
-        "version": "0.1.0"
+        "version": "0.1.0",
+        "edition": "Super Genius Edition"
     }
 
 @app.post("/api/chat")
@@ -181,9 +200,8 @@ async def chat_completions(request: Request):
     messages = body.get("messages", [])
     user_msg = messages[-1].get("content", "Hello") if messages else "Hello"
 
-    reply = f"Namaste! AYAT here. I received: '{user_msg}'. All systems are running locally with zero additional cost."
+    reply = f"Namaste Tarik! Main Ayat hoon. I received: '{user_msg}'. All systems running locally with zero additional cost."
 
-    # Check if streaming is requested
     if body.get("stream", False):
         async def event_generator():
             chunk_data = {

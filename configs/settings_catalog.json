@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "total_controls": 125,
+  "categories": [
+    {
+      "id": "persona_identity",
+      "name": "Persona & Identity",
+      "controls_count": 15,
+      "description": "Customize AYAT's affectionate girlfriend-style personality, Hinglish/Urdu speech, and creator branding."
+    },
+    {
+      "id": "voice_audio",
+      "name": "Voice & Audio",
+      "controls_count": 20,
+      "description": "Microphone input, speaker output, wake word, VAD, STT/TTS engine selection, and barge-in sensitivity."
+    },
+    {
+      "id": "intelligence_models",
+      "name": "Intelligence & Models",
+      "controls_count": 20,
+      "description": "OmniRoute free gateway, fallback providers, temperature, context limits, and local fallback."
+    },
+    {
+      "id": "memory_knowledge",
+      "name": "Memory & Knowledge",
+      "controls_count": 15,
+      "description": "Lifelong SQLite FTS5 memory, personal context, Obsidian knowledge vault, and privacy retention."
+    },
+    {
+      "id": "skills_mcp",
+      "name": "Skills & MCP",
+      "controls_count": 15,
+      "description": "Universal skill registry, capability discovery, MCP servers, and automatic skill creation."
+    },
+    {
+      "id": "automation_awareness",
+      "name": "Automation & Awareness",
+      "controls_count": 15,
+      "description": "Windows desktop control, browser automation, local news/weather situational awareness, and proactivity."
+    },
+    {
+      "id": "devices_media",
+      "name": "Devices & Media",
+      "controls_count": 15,
+      "description": "Smart home IoT, Haier Android TV cast/remote, and legal free TV/media playback."
+    },
+    {
+      "id": "security_recovery",
+      "name": "Security & Recovery",
+      "controls_count": 10,
+      "description": "Zero-cost policy enforcement, L0-L3 permissions, credential protection, watchdog, and backups."
+    }
+  ]
+}
