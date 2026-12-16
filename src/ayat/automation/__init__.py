@@ -1,0 +1,1 @@
+"""automation package for AYAT."""

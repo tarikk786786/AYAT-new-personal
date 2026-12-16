@@ -1,0 +1,1 @@
+"""awareness package for AYAT."""

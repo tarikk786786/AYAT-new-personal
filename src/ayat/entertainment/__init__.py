@@ -1,0 +1,1 @@
+"""entertainment package for AYAT."""

@@ -1,0 +1,1 @@
+"""resources package for AYAT."""

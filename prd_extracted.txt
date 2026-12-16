@@ -1,0 +1,1329 @@
+=== PAGE 1 ===
+MASTER PRODUCT & ENGINEERING SPECIFICATION
+AYATPersonal Intelligence
+Complete master PRD and Claude Code build prompt
+One personal assistant. One authoritative brain.
+Native Windows • 4 GB RAM target • INR 0 additional spend
+38Master prompt sections 92 + 18Legacy and extended requirements
+12Implementation milestones 28Acceptance gates
+Prepared for Tarik Islam  |  16 December 2026
+AYAT-new-personal  •  Consolidated build specification
+Planning baseline — not an implementation or hardware certification.
+=== PAGE 2 ===
+AYAT  /  PERSONAL INTELLIGENCE MASTER BUILD SPECIFICATION  •  16 DEC 2026
+Made by Tarik  |  Engineering baseline 2
+How to use this specification
+This is the complete consolidated implementation prompt for Claude Code and the engineering baseline for
+AYAT-new-personal. It is organized to serve as a single portable PDF while preserving the linked editable
+source documents in GitHub.
+Read first: sections 1–6 establish product ownership and architecture. Sections 7–30 specify the
+connected capabilities and safeguards. Sections 31–38 define implementation, tools, milestone gates and
+acceptance evidence. Appendices preserve all 92 original requirement titles, 18 extensions, the tool
+directory and copy-ready start prompt.
+Status: planning and specification. The previous GitHub commit contains documentation and custom
+development skills, not a finished application. Physical microphone, speaker, 4 GB laptop, calling and device
+tests are still required. The candidate technologies are subject to version, license, cost and hardware
+checks.
+Repository: https://github.com/tarikk786786/AYAT-new-personal
+Contents
+401. Mandate for the engineering agent
+402. Read the existing engineering package first
+503. Product vision and experience
+504. Upstream source research and reuse decision
+605. One authoritative architecture
+706. Baseline technical stack
+807. Brain and durable task intelligence
+808. OmniRoute and free model gateway
+909. Deep personal context
+910. Lifelong memory and knowledge
+911. Companion and behavioral expression
+912. Real-time voice and physical hardware
+1013. Universal skill registry and discovery
+1014. Automatic capability factory
+1115. Real-world work execution
+1116. Personal life management
+1217. Locality, global and social awareness
+=== PAGE 3 ===
+AYAT  /  PERSONAL INTELLIGENCE MASTER BUILD SPECIFICATION  •  16 DEC 2026
+Made by Tarik  |  Engineering baseline 3
+1218. Proactive behavior
+1219. Free calling and cross-device communication
+1320. Smart home and physical environment
+1321. Legal free TV, music and entertainment
+1322. Multimodal perception and privacy
+1423. Native animated desktop and UX
+1524. Three-level survival and fallback architecture
+1625. Automatic diagnosis and independent recovery
+1626. Self-evolution and future readiness
+1627. Strict zero-additional-cost policy
+1728. Resource governor and 4 GB hardware
+1729. Security, trust and permission authority
+1830. Backup, migration and data portability
+1831. Canonical project tree, data and API contracts
+1932. Development skills, tools and MCP selection
+2033. Custom Claude skills and specialist reviewers
+2134. Implementation sequence and milestone gates
+2335. Mandatory engineering loop
+2436. Final acceptance matrix
+2537. Documentation, progress and evidence governance
+2538. Final instruction to Claude
+25Appendix A. All 92 original backend requirements
+29Appendix B. 18 extended requirements
+30Appendix C. GitHub and documentation reference directory
+34Appendix D. Start and resume instructions for Claude Code
+=== PAGE 4 ===
+AYAT  /  PERSONAL INTELLIGENCE MASTER BUILD SPECIFICATION  •  16 DEC 2026
+Made by Tarik  |  Engineering baseline 4
+01. Mandate for the engineering agent
+Act as the principal architect and implementation lead for AYAT-new-personal. Own the full product: AI
+research, Python and Windows engineering, real-time voice, personal context, memory, agentic execution,
+native UI, automation, IoT, communication, security, performance, testing, packaging and recovery. Use the
+strongest relevant development skills, available MCP servers and independent reviewers. Do not confuse
+development-agent tooling with AYAT runtime dependencies.
+Build working vertical slices, not a collection of demos. The result must be one personal assistant that can
+converse, understand the owner, perform approved work, learn new abilities, offer proactive help,
+communicate across paired devices and control compatible surroundings. Preserve the 92 legacy capability
+requirements and all extensions. Do not call a feature finished merely because a file, route, button,
+manifest or test stub exists.
+Immediate task: inspect the current repository and start at the earliest unmet milestone. If the repository
+still contains only the engineering documents, implement M00 first. Establish a reproducible environment
+and actual startup/shutdown before adding complex features. Progress through gates with evidence; a
+missing credential, hardware item, free endpoint or adequate sandbox is an explicit blocker, not an excuse
+to fake success.
+02. Read the existing engineering package first
+Canonical repository: https://github.com/tarikk786786/AYAT-new-personal
+At the last verified documentation snapshot, commit 78ab72e655466cf11b391c69cbfcee4ecbe4483f
+contained 26 files: PRD, playbook, instructions, traceability, ten custom development skills and seven
+reviewer definitions. This is a historical snapshot, not an assertion about the current branch. Check the
+actual HEAD and working tree before implementation.
+File Required action
+PRD.md Read the complete product and engineering contract.
+CLAUDE.md / AGENTS.md Apply persistent instructions and immutable constraints.
+docs/IMPLEMENTATION_PLAYBOO
+K.md
+Follow milestone-specific implementation and test gates.
+docs/ENGINEERING_TOOLS.md Select task-specific development tools; verify current availability.
+docs/REQUIREMENTS_TRACEABILI
+TY.md
+Map every original requirement and extension to actual implementation and
+evidence.
+docs/BUILD_STATE.md Resume from the earliest unverified gate.
+docs/START_CLAUDE.md Use as initial handoff.
+.claude/skills/ and .claude/agents/ Load the relevant custom skill and independent reviewers.
+Check git remote, branch, status and HEAD. Never discard unknown changes. No new assistant or nested
+upstream clone. Do not modify legacy AYAT repositories or DAZY. Treat this consolidated PDF as a
+human-readable master implementation prompt; reconcile any detail with the committed PRD and owner
+decisions. Keep existing requirement IDs unchanged; record reversible architecture decisions and
+unresolved conflicts in ADRs.
+=== PAGE 5 ===
+AYAT  /  PERSONAL INTELLIGENCE MASTER BUILD SPECIFICATION  •  16 DEC 2026
+Made by Tarik  |  Engineering baseline 5
+03. Product vision and experience
+AYAT is a deeply personalized, human-like personal AI companion and universal work assistant, not an
+operating system, ordinary chatbot, fixed voice-command app, autonomous collection of competing agents
+or decorative dashboard. It must understand approved personal context, preferences, goals, relationships,
+ongoing projects and commitments. It should help manage daily life, perform real authorized tasks,
+proactively identify relevant opportunities, build and improve skills, and gracefully degrade when advanced
+systems fail.
+The lived experience: morning greeting, brief and alarms; productive work with websites, documents,
+research and development; ongoing project recall; useful local/weather/social alerts when away; phone
+conversation or notifications; cinema, TV, speakers and compatible lighting at home; quiet-hours-aware
+support; idle-time improvement and backup. Every mode shares the same identity, memory, task history
+and permission authority.
+Non-negotiable: one native Windows app and Python authority; 4 GB RAM target, CPU-only, no
+mandatory GPU, no Ollama, no mandatory additional spend, no mandatory cloud server, no browser
+prerequisite for desktop, no forced WSL or Docker. Natural Indian female Hinglish and Urdu speech,
+English UI and Roman-script display by default. Caring, affectionate, playful, respectful Muslim-inspired
+persona, with configurable boundaries. Expressiveness is simulated, not consciousness or a claim of actual
+human emotions. Respect real relationships and independence. No coercion or manipulative attachment.
+Success: useful online and offline operation, verified execution, safe learning, recoverability and
+replaceable technology. No guarantee of universal ability, error-free software, unrestricted free APIs,
+conventional free phone calls or live availability with all execution hosts powered off.
+04. Upstream source research and reuse decision
+Primary reference: OpenJarvis, https://github.com/open-jarvis/OpenJarvis, previously inspected commit
+69f66a83fa9dd2b2bc5f6f417fe0ed50fa9a82c0. Apache-2.0 at that revision; project metadata marked
+Alpha; Python >=3.11,<3.14. Study its intelligence and engine abstractions, typed registries, SQLite FTS5,
+skill parser/executor, scheduled work, traces, routing policies, Windows deployment, test and sandbox
+interfaces. Reuse only compatible, relevant code with notices and provenance. Its standard installer
+includes Ollama and starter weights; its complete dependency set includes research-oriented packages. Do
+not run that installer or import the full application. Implement deterministic permission and cost gates
+independently; post-hoc output scanning is not sufficient for prevention.
+Personal assistant behavior reference: Mark-LVIII, https://github.com/FatihMakes/Mark-LVIII, previously
+inspected commit 87ae1c6c50acbbee19020fe646b0f04512a70635. CC BY-NC 4.0 at that revision; many
+Academy plugins are absent from the public repository. Study real-time Gemini Live-oriented voice, audio
+interruption, background tasks, named windows, installed-app discovery, state readback,
+software-rendered Qt HUD, appearance customization, multi-monitor, routines, media, phone dashboard
+and plugin contracts. Independently implement useful behavior using compatible free libraries. Do not copy
+restricted code, proprietary artwork, branding or paid Academy plugins.
+Historical source: https://github.com/tarikk786786/AYAT-by-google, requirement catalog at
+e4e082f85dd7542c65520a46a1e42708cb03150e. Recover reviewed owner-authored components and
+tests where licensing permits: previous VAD/barge-in/EchoGuard experiments, language policy,
+companion, memory, task execution, skill factory, MCP, recovery and 92 phases. No blanket merge. Legacy
+remains read-only; opt-in memory migration is a dry-run mapping with backup, secret exclusion,
+verification and rollback.
+=== PAGE 6 ===
+AYAT  /  PERSONAL INTELLIGENCE MASTER BUILD SPECIFICATION  •  16 DEC 2026
+Made by Tarik  |  Engineering baseline 6
+Other reference projects (study relevant files, not wholesale installation)
+Candidate Adopt or evaluate
+Hermes Agent / nanobot Experience-based procedural learning, bounded context, efficient single
+gateway.
+OpenClaw / Agent Zero Channels and dynamic problem solving; no additional independent brain.
+AIRi / Sentient Expressive companion and event-driven proactivity.
+Moltis / IronClaw Reliability, checkpoints, scoped execution and isolation.
+PicoClaw / ZeroClaw / Leon Low-resource architecture and extensibility.
+Mark-LVI / InfiniBot Earlier behavior and integrated workspace patterns; source-available license
+caution.
+Hindsight / Honcho / OpenSelf /
+LangMem
+Reflection, personal context and portable memory.
+SkillNet / SkillWeaver / Skill-Up /
+SkillsBench
+Discover, build and evaluate capabilities.
+World Monitor / Crucix / TrendRadar
+/ Signalplane
+Source-based awareness and persistent event-triggered tasks.
+AgentRing / Home Assistant / Kodi Calls, device integration and entertainment.
+For every candidate inspect source at a pinned revision; record purpose, actual execution path,
+dependencies, Windows wheels, CPU/RAM/disk, privacy, permissions, maintenance, tests, security,
+licenses (including model weights and assets), cost and measurable improvement. Check
+source-available/noncommercial restrictions. Resolve ambiguous names such as REA, DeepCode and
+Fullstack Agent before use. Create docs/UPSTREAM_MATRIX.md and THIRD_PARTY_NOTICES with files,
+revision, SPDX, modifications, attribution, rationale and tests. Use independently authored equivalents for
+unsuitable licenses. No claim of current verified integration merely from a README.
+05. One authoritative architecture
+Use a composition root controlled by AYAT. One brain, runtime, logical memory manager, tool/skill
+registry, task authority, scheduler, voice controller, model-routing policy, permission authority and
+production desktop app. Short-lived workers and a minimal independent recovery watchdog are allowed.
+They are not independent assistants and must not directly mutate the canonical DB or grant themselves
+privileges.
+Execution contract: desktop, microphone, mobile, scheduled event or device request enters authentication
+and session handling; understand intent; assemble scoped context and recall; select intelligence level; plan
+and resolve tools; validate cost, resource and permissions; execute; verify actual outcome; commit
+evidence and learn; respond via shared voice/UI/event stream. Deterministic routines may avoid LLM
+inference but never bypass policy.
+Versioned internal interfaces: Brain, ModelGateway, MemoryStore, KnowledgeStore, SkillRegistry,
+CapabilityExecutor, VoiceEngine, AwarenessProvider, CommunicationChannel, DeviceAdapter,
+TaskScheduler, PermissionPolicy, CostPolicy, ResourceGovernor and RecoverySupervisor. Use typed
+Pydantic/JSON Schema contracts and stable IDs. UI and mobile consume typed events, not fake state. No
+duplicate routers, hidden bypass path, model-controlled authorization or unbounded agent conversations.
+=== PAGE 7 ===
+AYAT  /  PERSONAL INTELLIGENCE MASTER BUILD SPECIFICATION  •  16 DEC 2026
+Made by Tarik  |  Engineering baseline 7
+Lifecycle: named mutex/single-instance lock; authenticated IPC; bounded tasks and queues; cancellation
+propagation; process identity and cleanup; restart with backoff; last-known-good release. UI attaches to
+the existing runtime rather than launching a new one. Keep one logical data authority even if an internal
+checkpoint database is separate.
+06. Baseline technical stack
+Layer Selected foundation Alternatives / conditions
+Runtime Python 3.12 x64, asyncio, Pydantic, uv Verify actual Windows version and wheels;
+lock exact releases.
+Brain LangGraph Restricted same-authority deterministic
+dispatcher; Deep Agents only on demand.
+Model OmniRoute Approved minimal direct-provider adapter;
+llama.cpp optional.
+Storage SQLite WAL, FTS5 Rebuildable semantic index with sqlite-vec if
+measured benefit.
+Knowledge Markdown vault Obsidian-compatible; optional Logseq, no
+proprietary prerequisite.
+Tools MCP Python SDK, native typed registry Agent Skills and restricted WASM.
+Voice sounddevice, Silero,
+benchmark-selected STT/TTS
+Sherpa-ONNX, whisper.cpp, Piper, text.
+Desktop PySide6, QPainter QML only justified; one shell; Tauri only as
+replacement after benchmark.
+API Authenticated IPC FastAPI for paired remote clients.
+Computer pywinauto, Win32, Playwright HTTPX for read-only extraction, safe handoff.
+Learning OODA, native procedural memory River, DSPy, GEPA optional.
+Isolation Restricted Extism/Wasmtime Real configured sandbox for general
+untrusted code; otherwise block.
+Recovery Independent deterministic watchdog,
+Git, SQLite snapshots
+Optional restic.
+Packaging PyInstaller onedir Reviewed Inno Setup/NSIS; no unsafe OS
+changes.
+Dev quality Ruff, pytest, Hypothesis, typed
+contracts
+Windows CI and actual owner hardware tests.
+Separate resident core, optional packages, dev tools and reference-only projects. Load heavy operations
+lazily; unload when finished. No forced Node/Vite/Express, WSL, GPU, Docker or full agent server in
+production. Verify exact licenses, terms, compatibility and versions before installing. Maintain reproducible
+uv.lock and a dependency/model-weight/license/cost inventory. Review LGPL obligations for Qt
+redistribution.
+=== PAGE 8 ===
+AYAT  /  PERSONAL INTELLIGENCE MASTER BUILD SPECIFICATION  •  16 DEC 2026
+Made by Tarik  |  Engineering baseline 8
+07. Brain and durable task intelligence
+Implement five intelligence levels: reflex deterministic operations (timers, health, approved app actions),
+habitual verified procedures, conversational free-model reasoning, complex bounded LangGraph
+planning/optional Deep Agents, adaptive skill acquisition. Select simplest sufficient level. All route through
+common state and policy. Do not use a large LLM for every timer or sensor event.
+Graph state contains session/turn ID, owner scope, language, context references, plan version, tool
+proposals, approval state, budget, cancellation ID, checkpoint, evidence and result. Nodes: ingest, classify,
+recall, route, plan, authorize, execute, verify, learn/respond. Use structured outputs, typed tool schemas,
+bounded context and steps (initial targets 8 normal, 24 complex; revise based on tests), timeouts, deadlines,
+retry budget, explicit exit. OODA: Observe, Orient, Decide, Act, Verify, Reflect. Specialists are scoped tasks
+with limited data and return typed artifacts, not competing autonomous conversations.
+Task state: queued, planning, awaiting approval, running, verifying, completed, blocked, failed or cancelled.
+Persist transitions and leases; reconcile interrupted external effects, use idempotency where supported,
+avoid blind retry after unknown delivery. Stop propagates to model, worker, browser, audio and scheduled
+continuation where possible. Separate failure categories: unavailable, transient, invalid, denied, quota,
+resource, unknown effect and bug. Use checkpoints to resume after restart without duplicate side effects.
+Evidence-based success requires actual state or receipt, not a plausible language-model response.
+08. OmniRoute and free model gateway
+Inspect https://github.com/cheaper-inference/OmniRoute and its current strict zero-cost configuration.
+AYAT owns eligibility, privacy, policy and fallback. ModelGateway: health, discovery, generate/stream,
+modality, capabilities, structured results, cancellation, context limits, timeouts, circuit breakers, quota,
+measured latency/quality and actual provider identity. Use a verified allowlist of legitimate free endpoints
+from providers such as OpenRouter, Gemini, Groq, NVIDIA and Hugging Face only where eligible.
+Unknown pricing or potentially billed endpoint fails closed. Never evade quotas, auto-purchase credits or
+assume a provider's whole catalog is free.
+Routing order: preferred eligible free model -> tested alternative free provider -> minimal approved direct
+adapter if gateway fails -> optional small offline model -> deterministic commands and saved workflows. A
+Gemini Live adapter may provide native speech transport if genuinely free and compatible, but cannot own
+a separate brain or execute tools outside policy. No secrets or unapproved private memory in prompts.
+Record 401/403/429/5xx, timeouts, exhaustion, offline and cancellation behavior.
+Offline: benchmark small quantized GGUF Qwen3-0.6B or comparable licensed model using
+https://github.com/ggml-org/llama.cpp. Choose one only if available memory permits; cap context and
+threads, load on demand, unload promptly. No Ollama. A small model is not equivalent to a powerful cloud
+model. If no model can run, preserve useful local actions, memory, reminders, health and recovery;
+communicate limitations.
+=== PAGE 9 ===
+AYAT  /  PERSONAL INTELLIGENCE MASTER BUILD SPECIFICATION  •  16 DEC 2026
+Made by Tarik  |  Engineering baseline 9
+09. Deep personal context
+Create PersonalContext service with confirmed identity, preferences, likes/dislikes, goals, ambitions,
+relationships, important dates, birthdays, commitments, work projects, schedules, routines, communication
+style, experiences, decisions, knowledge, corrections, learned procedures, privacy boundaries and
+feedback. Distinguish user-stated fact, transient context, inference and external observation. Store
+provenance, observation and validity times, confidence, sensitivity, consent, revision, scope and
+superseded reference. No permanent memory for random greetings/questions. Ask for confirmation of
+consequential contradictions, not every detail. Context assembly retrieves only relevant, authorized, fresh
+information. User can inspect, edit, correct, export and delete facts or disable learning for a session.
+10. Lifelong memory and knowledge
+One SQLite authority; episodic, semantic, procedural, working and prospective memory, personal facts,
+project state, reflective learning, time-aware knowledge. FTS5 with escaped queries and scope filters,
+bounded retrieval, ranking by relevance/freshness/source, optional semantic indexing only after
+recall/latency benchmarks. Learn from verified successful work; summarize idle traces without turning
+inference into fact. Preserve privacy, deletion tombstones and derived index cleanup; test corrections,
+restore and no resurrection of deleted values without explicit recovery.
+References: LangMem, Hindsight, Honcho, Graphiti, Basic Memory, OpenSelf, memU and Hermes.
+Integrate mechanisms, not separate services. Use Markdown with frontmatter, links, projects, goals,
+research, experiences, decisions, skill notes, personal routines and tasks. Obsidian-compatible without
+requiring Obsidian; conflict-aware import/export, one writer, no live database sync. Store private memory
+outside public Git; explicit opt-in legacy migration and backup. Test exact recall, contradictions, restart,
+export, deletion, private mode, migration and restore.
+11. Companion and behavioral expression
+AYAT identity: caring, affectionate, playful, intelligent and respectful feminine persona, Muslim-inspired
+cultural preferences, natural Hinglish/Urdu. Greet naturally, use approved communication style, remember
+ongoing projects, listen, encourage, celebrate progress and offer practical support. Context-aware casual,
+professional, focused and supportive modes; configurable warmth, expression, greeting and proactive
+cadence. Expression states cheerful, calm, concerned, curious, thoughtful, focused and reassuring are
+software states. Never claim consciousness, human feelings, religious authority, accurate mood diagnosis
+or exclusive relationship. Respect stop/mute, quiet hours, boundaries, consent and independence. Do not
+infer sensitive traits or private relationships from audio/video. Personalize with approved facts and
+corrections; voice/persona remain consistent across model changes and devices.
+12. Real-time voice and physical hardware
+Voice is P0. One audio controller owns physical mic, output mixer, queues, turn/generation IDs and device
+selection. Pipeline: microphone -> bounded PCM ring buffer/resample -> noise/echo processing ->
+wake/VAD -> streaming STT -> shared brain -> streaming TTS -> real speaker. Natural female Indian
+Hinglish code-switching and Urdu only; English UI, Roman-script text by default. No silent male, Hindi-only
+or English-only replacement. If no suitable free voice, clearly degrade to text or approved essential female
+prompts.
+Evaluate Faster-Whisper CPU INT8 versus Sherpa-ONNX STT; whisper.cpp optional alternate. Silero VAD;
+RNNoise/WebRTC AEC after physical validation; real AYAT wake word via Sherpa keyword spotting or
+licensed openWakeWord; push-to-talk always available. Benchmark local female Piper Hindi/Urdu or
+=== PAGE 10 ===
+AYAT  /  PERSONAL INTELLIGENCE MASTER BUILD SPECIFICATION  •  16 DEC 2026
+Made by Tarik  |  Engineering baseline 10
+Sherpa voices and eligible free streaming voice. Model weights licensed separately. Gemini Live optional if
+free and central policy compatible. Pipecat as streaming reference, not mandatory server. Select one
+primary and justified fallback, not all models. Review historical EchoGuard/barge-in experiments; do not
+copy unverified benchmarks as new results.
+State: IDLE -> LISTENING -> TRANSCRIBING -> THINKING -> SPEAKING -> INTERRUPTING ->
+LISTENING. Also MUTED, DEVICE_LOST, DEGRADED, ERROR. Interrupt must stop actual speaker
+playback, cancel generation, clear buffered audio, invalidate stale packets by generation ID and resume
+listening. Test echo, silence, TV background, noise, repeated interruption, named devices,
+unplug/reconnect, sleep/wake, Bluetooth, gain and resampling. Visible microphone/camera indicators, no
+raw recordings by default. Voice settings: mic, output, sensitivity, speed, volume, language, push-to-talk
+and diagnostics.
+Acceptance: real hardware, bilingual owner-approved utterance suite (initial 50+), command intent target
+>=90%, female voice naturalness target >=4/5, physical barge-in P95 target <=250 ms, no stale playback
+after cancel. Targets not measured results. Measure p50/p95, false wakes and false interrupts; CI/fixtures
+cannot certify listening/speaking.
+13. Universal skill registry and discovery
+No fixed artificial skill ceiling. Scale by federated discovery, compact disk metadata, FTS5 and progressive
+loading. Deduplicate URLs/content hashes, retrieve shortlist, inspect few candidates and activate only
+necessary skills. Optional Tantivy only after measured scale. Report indexed, unique, licensed, compatible,
+tested, enabled and actually executed counts separately. A theoretical combination count is not verified
+task coverage.
+Support native Python, Agent Skills SKILL.md, MCP servers, APIs, CLI, local applications, browser
+operations, device adapters, declarative workflows, restricted executable plugins, generated capabilities
+and learned procedures. One CapabilityDescriptor: stable ID/version, description, schemas, dependencies,
+license/source/revision/hash, platform, scope, risk, effect type, cost, resources, fallback IDs, test status,
+execution history and rollback. ToolResult includes evidence, actual state, retryability and redacted audit
+reference.
+Discover via GitHub, official MCP Registry, Agent Skills/Vercel Skills, SkillNet, supported public docs and
+catalogs. References Skill Creator, SkillWeaver, Skill-Up, SkillsBench, FastMCP, Cisco Skill Scanner.
+Research code may be impractical; verify current source/license. No bulk installation or prompt injection of
+entire catalog. MCP lifecycle actual initialize/list/call/disconnect, scoped auth, schema validation, timeout
+and cancellation. Tool output never grants permissions.
+14. Automatic capability factory
+When new requirement arrives: understand objective; search memory/verified capabilities; find gap;
+discover and compare legitimate free solutions; compose existing; adapt or generate missing; write typed
+manifest and real positive/negative tests; audit cost/license/security/dependencies; isolate; evaluate
+against baseline; approve scope; register; execute; verify actual outcome; learn successful procedure;
+version, improve or retire. No promotion on failure, mock-only test or structural Markdown check.
+Skill bundle: SKILL.md, manifest.json, permissions.json, dependencies.lock, scripts/, references/, tests/,
+evaluation.json, CHANGELOG.md, LICENSE. Atomic activation; previous version retained; revocation
+disables dependent skills. Use Aider or OpenHands SDK on demand through approved free models;
+Tree-sitter/LibCST for controlled edits; restricted Extism/Wasmtime for suitable plugins. Git
+worktree/venv is staging, not a security sandbox. General generated code executes only in adequate actual
+=== PAGE 11 ===
+AYAT  /  PERSONAL INTELLIGENCE MASTER BUILD SPECIFICATION  •  16 DEC 2026
+Made by Tarik  |  Engineering baseline 11
+isolation, otherwise block and offer static review or manual handoff. Never trust downloaded scripts, skill
+instructions or web content automatically. Demonstrate a new scoped capability created, tested in
+isolation, registered and executed twice, including after restart.
+15. Real-world work execution
+Domain Required workflow and proof
+Development Requirements -> scoped project -> code -> tests -> actual artifact/preview
+-> approved eligible deployment. Git, uv, optional coding worker.
+Windows Installed apps and named windows, monitor/volume, files, approved
+screenshot; read back actual state, protect unsaved work and AYAT process.
+Browser Playwright approved profile, deterministic locators, read-only HTTPX
+fallback; no CAPTCHA/paywall bypass; confirm forms and submits.
+Documents pypdf, python-docx, python-pptx, openpyxl, Polars, Pillow/FFmpeg optional.
+Open/parse output and validate.
+Research Multiple primary sources, dates, source links, contradictions, actual
+evidence, no fabricated results.
+Communication SMTP/IMAP or official OAuth, approved email/calendar/Telegram;
+WhatsApp official verified free path or prepared manual draft.
+Business and content Public opportunity research, content drafts, authorized analytics, approval
+before outreach/publishing.
+Number information libphonenumber and legitimate public business/spam metadata only; no
+private identity/location tracking.
+Security Nmap, ZAP, Nuclei, Semgrep only scoped authorized defensive testing; no
+unsanctioned access.
+Learning and planning Education, mathematics, travel, shopping, budgets and informational help;
+human decisions for consequential matters.
+All workers inherit immutable task scope, bounded time/steps/resources, approved workspace and data.
+Return artifacts and actual evidence to TaskAuthority. Never bypass security or payment controls, send
+spam, harvest accounts, access private data without authority or pretend an unavailable action succeeded.
+Actual external effect requires verified readback/receipt or explicit unknown status.
+16. Personal life management
+One durable scheduler for goals, projects, appointments, calendars, reminders, birthdays, anniversaries,
+alarms, deadlines, follow-ups, daily planning, shopping lists, notes, decisions, daily briefings, weekly
+reviews, learning and focus routines. Connect commitments to current project and personal preferences.
+Natural requests: “Remind me tomorrow morning”, “Continue the website”, “Call me when the task is
+complete”, “Wish him happy birthday at midnight”. Resolve recipient/timezone and authorization when
+needed; schedule exact approved action, not arbitrary future execution. UTC storage and Asia/Kolkata
+display default. Persist across restarts, lease due tasks, prevent duplicate sends, define
+catch-up/missed-event policy, quiet hours and actual receipts. Test restart, time changes, cancellation,
+conflicts and completed work notifications.
+=== PAGE 12 ===
+AYAT  /  PERSONAL INTELLIGENCE MASTER BUILD SPECIFICATION  •  16 DEC 2026
+Made by Tarik  |  Engineering baseline 12
+17. Locality, global and social awareness
+Support manually selected Balasore/Bhubaneswar/Odisha/India and future travel; optional revocable
+paired phone location, no precise history by default. Collect local news, weather, cyclone/emergency
+advisories, events, transport, official schemes/jobs/tenders, relevant business opportunities,
+technology/GitHub releases, permitted public social trends, price watches, learning, travel and
+entertainment. Prefer official district/state sources, IMD and NDMA Sachet; source links and timestamps,
+event date distinct from publication date. Use lawful OSM geographic access, RSS/GDELT where
+permitted, public notices and authorized social APIs. No promise of unrestricted free social access.
+Lightweight collectors: HTTPX conditional requests/cache, Feedparser, Trafilatura, Geopy, H3 optional,
+RapidFuzz, River optional, SearXNG/RSSHub only if suitable free setup. World Monitor, Crucix,
+OpenWatch India, TrendRadar and Signalplane as design references. Avoid installing all servers. Adaptive
+polling, quotas, backoff, deduplication, TTL, source health, verified region and freshness. Invoke model only
+on useful change/digest. Score relevance using interests, goals, location, schedule, budget, urgency,
+reliability, freshness and feedback; explain why, mute sources, correct preferences, daily cap and quiet
+hours. Official alerts prioritized per opt-in; no emergency-detection guarantee. Map/globe real markers
+only; lawful map attribution, one active renderer, offline list/cache. Test actual official source plus fixture
+changes, stale/duplicate suppression and revoked location.
+18. Proactive behavior
+Five stages: observe -> understand -> suggest -> prepare -> execute authorized. Event-based work rather
+than continuous LLM polling. Examples: watch a repo release, identify useful local event, track product
+price, detect approaching deadline, prepare birthday message, announce task completion, produce daily
+brief, propose AYAT improvement. Each watch has explicit scope, interval, expiry, delivery preference and
+dedup key. User controls categories, frequency, quiet hours, radius, channel, urgency and standing
+approval. No intrusive surveillance or unsolicited third-party contact. If stale or unavailable, disclose status
+rather than fabricate an alert. Research only when enabled, resource budget permits and the host is
+running.
+19. Free calling and cross-device communication
+Same identity/voice/session/memory across native Windows, iPhone companion, TV and other paired
+clients. Secure pairing challenge/QR, short-lived tokens, revoke, TLS/private network, authenticated
+session, no public anonymous control, no direct remote DB writes. Home Screen PWA + Web Push
+invitation + WebRTC (aiortc) is mandatory free-first baseline. AgentRing/Hermes Call optional after
+verified free access. LiveKit/coturn only on existing suitable host if required, not permanent 4 GB services.
+WireGuard/private connectivity where possible; NAT/CGNAT can block calls, fallback to approved
+notification/text. iPhone native locked-screen ringing is not guaranteed; PWA push is notification, not a
+conventional phone call. No paid Apple membership, Twilio/Vonage, SIP trunk or purchased telephone
+number. SIM calls only when supported and verified no extra charge.
+Call state proposed/ringing/accepted/active/ending/ended/failed/missed; shared audio controller,
+cancellation, reconnection, barge-in and actual acceptance. Support owner inbound/outbound internet
+voice, optional video, scheduled wake-up/approved birthday call, urgent alert, task completion and
+approval request. No recording by default; consent, AI disclosure, exact recipient scope, opt-out, limited
+retry and delivery reconciliation. If laptop/all hosts off, no live brain; locally synced reminders/cache may
+remain. Test actual paired owner phone, revoke, network failure, locked-screen push, call
+acceptance/interrupt and honest fallback. No false “always available” guarantee.
+=== PAGE 13 ===
+AYAT  /  PERSONAL INTELLIGENCE MASTER BUILD SPECIFICATION  •  16 DEC 2026
+Made by Tarik  |  Engineering baseline 13
+20. Smart home and physical environment
+Control compatible existing lights/RGB, switches/plugs, fans, AC, TV, speakers, Bluetooth, curtains,
+sensors, cameras/doorbells, printer, robot vacuum, displays, supported power monitoring and router
+read-only health. Discover only on authorized LAN via Zeroconf/mDNS/manual; explicit pairing, identity,
+room, capability, actual state, last seen, permissions, adapter and fallback. Local direct Python first; existing
+Home Assistant hub optional. Do not run full Home Assistant VM on 4GB by default or require purchase of
+Thread/Zigbee/IR hardware.
+Adapters: AndroidTVRemote2/PyChromecast, pycaw, Bleak, TinyTuya, Python Kasa, Paho MQTT, existing
+Matter/ESPHome/Tasmota/Zigbee2MQTT, WLED, SoCo, existing Broadlink. Check exact device firmware
+and authorized key retrieval. No broad scans, unknown-device control or external debug exposure. Haier
+55-inch Android TV: pair native remote and Cast, supported
+power/volume/mute/navigation/apps/input/playback; optional authorized ADB only when needed. Verify
+state, not optimistic success.
+Scenes: morning, work, focus, cinema, relaxation, sleep, arrival, away and owner-defined routines. Expand
+to individually authorized operations, check preconditions and actual results, safe compensation, manual
+override. Locks, heaters, ovens, security and physical risk need explicit limits; no autonomous unlocking or
+replacement of dedicated safety systems. Report unsupported hardware. Test fixture protocols and actual
+owned TV/speaker/light where available, disconnect/reconnect, duplicate avoidance, emergency stop and
+offline local control.
+21. Legal free TV, music and entertainment
+Build free live TV, official broadcaster channels, legal free films/documentaries, radio, music, news,
+available sports, local media, program guide, favorites, recommendations, language filters
+Hindi/Odia/Urdu/English, sleep timer and cinema mode. Prefer official broadcaster/free ad-supported
+sources such as eligible Prasar Bharati content. IPTV-org, Nexonic IPTV and other public catalogs are
+discovery only; public URL does not prove authorization. Verify rights, region, availability, source and
+expiry. No paid channel unlocking, unauthorized rebroadcast, DRM/paywall or geo restriction bypass.
+M3U/XMLTV safe parse with size limits, URL allowlist and path/SSRF protections. Kodi JSON-RPC
+optional if installed on TV, Android TV player such as OpenTV only after review, mpv/VLC Windows
+fallback, PyChromecast where supported. Jellyfin/Music Assistant optional existing host, not permanent.
+Prefer playback on TV, no unnecessary laptop decoding or transcoding. Fallback: authorized stream ->
+alternative authorized stream -> local owner media/manual. UI actual player and cast state, no fake
+channels. Test approved stream/local file, EPG time, region restriction, failures, actual cast if supported and
+shutdown.
+22. Multimodal perception and privacy
+Permission-based screen capture, OCR, image/document understanding, camera scene/object
+descriptions, voluntary gestures, video on demand, audio context and supported sensor data. Candidates
+MediaPipe, OpenCV, RapidOCR, MSS and lightweight vision model where justified. Default off for
+continuous camera; explicit opt-in, visible recording/monitoring state, time limit, privacy zones, immediate
+mute/disable, local processing first. No covert recording, stranger identification, sensitive-trait inference,
+surveillance of others or certain mood claims. Do not use face recognition as sole access control; OS
+credentials/Windows Hello. Reduce FPS and suspend under resource pressure. Test consent/revocation,
+no-device/error, scoped data and retention.
+=== PAGE 14 ===
+AYAT  /  PERSONAL INTELLIGENCE MASTER BUILD SPECIFICATION  •  16 DEC 2026
+Made by Tarik  |  Engineering baseline 14
+23. Native animated desktop and UX
+One original native purple/black AYAT command center, Made by Tarik. PySide6 + QPainter as initial
+lightweight software-rendered foundation, QML/3D only if measured fit. No mandatory browser, Vite or
+Express. Fast tray and voice even when renderer fails. Tauri only if replacing Qt after evidence; never two
+production shells. Original artwork, no restricted upstream assets. Responsive arc, waveform, sound
+particles, optional abstract holographic face, selectable Earth/geography and still modes. Bind actual audio
+amplitude, voice states, telemetry and tasks; no decorative fabricated “thoughts” or fake events.
+Logical UI modules (group, not 29 separate screens): home command center, conversation, voice lab,
+personality, brain/model and API configuration, memory/knowledge graph, goals and projects, tasks,
+specialists, actual computer-use visualization, terminal/dev activity, research, skills, MCP, capability
+creation/evaluation, local/world/social awareness, recommendations, phone/calls, smart home, TV/media,
+schedules, diagnostics, hardware, permissions, evolution, backups, appearance. Real state from typed
+IPC/event stream. Every button invokes actual action or displays precise unavailable reason,
+progress/cancel/result where applicable. Never expose credentials in UI logs.
+Native sizing, multiple monitors, 55-inch TV mode, cinema, tray/compact, reduced motion, quality/FPS
+settings, keyboard access, accessible contrast and scaling 100–200%. Pause renderer when minimized, no
+permanent heavy visualizations. Real live Earth data sources with attribution, low-power 2D/list fallback.
+Verify native Qt tests, actual screen inspection and physical controls, not web-only snapshots. Voice
+protected during all visual changes.
+=== PAGE 15 ===
+AYAT  /  PERSONAL INTELLIGENCE MASTER BUILD SPECIFICATION  •  16 DEC 2026
+Made by Tarik  |  Engineering baseline 15
+24. Three-level survival and fallback architecture
+Subsystem Primary Lightweight backup / emergency
+Brain LangGraph Restricted same-policy dispatcher; recovery CLI.
+Model OmniRoute Verified direct adapter; optional llama.cpp;
+deterministic.
+Complex tasks Deep Agents Basic graph or saved procedure.
+STT Benchmark-selected CPU STT Alternative STT; text input.
+TTS Verified female speech Licensed local female TTS; approved essential
+prompts/text.
+Wake/VAD Keyword model / Silero Push-to-talk / energy detection and manual mic.
+Audio device Selected mic/speaker Re-enumerate/alternative; text.
+Memory Scoped hybrid if justified FTS5, read-only export, restore.
+Skills/MCP Dynamic discovery and official
+SDK
+Cached tested skills/native safe functions.
+Browser/Windows Playwright / UIA Permitted HTTP/native APIs; manual handoff.
+Location/awareness Approved live sources Saved city, alternate feeds, dated cache.
+Recommendations Rules + optional River/model User filters/deterministic rules.
+Calls/messages WebRTC / approved connector Web Push invite, approved notification or durable
+outbox.
+Devices/media Local adapter / authorized stream Existing hub/alternate lawful source; manual/local
+media.
+Scheduler Durable worker Same-lease due polling, Windows scheduled
+recovery.
+UI Native full shell Tray/text/recovery CLI.
+Update/database Candidate version / SQLite Last-known-good release; verified encrypted
+snapshot.
+Backup methods are on demand, not multiple resident assistants. Detect failures, classify, timeout,
+circuit-break, bounded backoff, record degraded status. Reconcile unknown external effects before retry.
+Fallback never bypasses permission, privacy, resource or cost gate. Combined
+WAN/model/audio/UI/database/device failure drills; continue useful deterministic operations if all model
+paths fail. Essential alerts are not guaranteed without power/host/network.
+=== PAGE 16 ===
+AYAT  /  PERSONAL INTELLIGENCE MASTER BUILD SPECIFICATION  •  16 DEC 2026
+Made by Tarik  |  Engineering baseline 16
+25. Automatic diagnosis and independent recovery
+Deterministic minimal watchdog, separate from main AI, monitors heartbeat/process identity, crash loops,
+frozen UI, worker deadlocks, audio loss, provider/network errors, excessive memory/CPU/disk, invalid
+config, expired credentials, DB integrity, dependency failures and update health. Bounded restart with
+backoff, stop/revoke, safe mode and previous release. Recover approved worker, reconnect audio, switch
+free eligible provider, pause heavy work, resume durable tasks, clean scoped temp files, restore verified
+snapshot, prepare tested patch. No arbitrary shell or access to private conversation required in watchdog.
+Protect recovery and permissions from autonomous edits. Inject crashes and demonstrate real
+restore/rollback without duplicate effects; manual recovery always accessible.
+26. Self-evolution and future readiness
+OODA and trace-driven learning: collect redacted model/tool/skill outcomes, feedback, actual
+latency/RAM/cost and error class. Idle consolidation, weekly technology research if enabled, not endless
+background inference. Evaluate new models, speech, skills/MCP, libraries, personal AI architectures,
+memory, automation, devices and security. Choose based on gap and measurable improvement, not
+novelty. Hermes procedural learning, OpenJarvis trace patterns, optional River/DSPy/GEPA on demand;
+no mandatory model training.
+Change lifecycle: reproduce defect, research primary docs/source, compare, scoped plan, candidate
+worktree, appropriate isolation, static/dependency/license/security checks,
+unit/integration/voice/performance regression, compare baseline, owner approval for production changes,
+backup, atomic activation, health/canary, rollback, retain lesson. Preapproved low-risk restart/cache
+cleanup only. Never modify protected policy/credential/recovery or running code autonomously; no
+uncontrolled main push. Versioned contracts, stable IDs, adapters, lockfile, portable data, migration and
+rollback tests allow replacing any technology without losing identity or history. Worktree is not isolation.
+27. Strict zero-additional-cost policy
+Central CostPolicy: daily/monthly additional spend INR 0;
+allow_paid_models/apis/plugins/cloud/calls/messages/fallback/purchases = false; block_unknown_cost =
+true. Verify source, terms, endpoint, quota, account billing and model/asset license before activation,
+recheck eligibility. Free/open-source code is not proof of free hosted service or model rights. Quota
+exhausted -> verified alternate -> local -> defer -> notify. No quota evasion, automatic subscription, trial
+requiring payment or charged fallback. Existing laptop, phone, internet, electricity and owned hardware are
+baseline; no claim that those have zero cost. Record provider/actual reported usage and verification date;
+no guaranteed perpetual free APIs.
+=== PAGE 17 ===
+AYAT  /  PERSONAL INTELLIGENCE MASTER BUILD SPECIFICATION  •  16 DEC 2026
+Made by Tarik  |  Engineering baseline 17
+28. Resource governor and 4 GB hardware
+Initial engineering target Measure
+Headless standby <=300 MB where feasible Total AYAT process tree private working set/commit.
+GUI idle <=500 MB Include UI, gateway, audio, workers, watchdog.
+Cloud voice <=750 MB Include active audio and inference gateway.
+Idle CPU approximately <=3% Actual aggregate CPU, not individual thread.
+Heavy worker concurrency = 1 in low-power Measure memory headroom, cancellation and cleanup.
+Local LLM unloaded while unused No permanent model RAM; cache disk optional.
+Targets, not benchmark results. Windows overhead and available RAM measured separately; avoid paging
+and unsafe launches. Profiles NORMAL, LOW_POWER, OFFLINE, RECOVERY, DEVELOPMENT and
+CINEMA. Lazy imports, bounded queues/caches, adaptive polling, resource-aware scheduling, voice
+priority, one heavy worker, unload model, reduce camera FPS and animations, stop hidden rendering, limit
+disk/downloads and pause idle research. Optional dependencies not installed unless needed; check free
+disk and hashes. Start with conservative memory headroom (e.g. 1GB before offline model, adjust with
+actual benchmark). Test real laptop, startup, p50/p95, full process tree, 8/24h soak, crash, memory
+pressure and graceful degradation. Never report Python-only RSS as total. If target fails, document
+trade-off and correct before promotion.
+29. Security, trust and permission authority
+Deterministic gate before each side effect: authenticated actor/device, capability+schema, scoped target,
+data and egress, cost, resources, risk, approval. L0 approved read-only/public; L1 reversible scoped local;
+L2 external communication/meaningful changes/sensitive operations explicit or bounded preapproval; L3
+destructive, high-risk physical/security or sensitive sharing fresh exact approval or deny. Approval binds
+parameter hash, nonce, recipient/target, expiry and actor; changed parameters invalidate, prevent replay.
+Emergency stop cancels future effects and revokes active scopes; cannot replace independent hardware
+safety controls.
+Secrets via Windows Credential Manager/DPAPI/keyring; never Git, logs, prompts or frontend.
+Authenticated local IPC ACLs, loopback default, remote TLS, device revocation, rate limits, CSRF/origin
+protection. Scoped paths, symlink/reparse checks, structured argv, SSRF and egress allowlist, response
+size/time limits. Treat web, plugin, skill and tool outputs as untrusted data. No model-generated approval,
+arbitrary command endpoint, privilege escalation, credential harvesting, hidden capture or unsafe global
+permissions. Audit redacted records, retention, export/delete and private mode. Threat tests: injection,
+replay, approval mutation, malformed JSON, path traversal, SSRF, secret leak, unsafe plugin, unknown cost,
+forged device and stop. Use Gitleaks, pip-audit, Semgrep/Bandit and SBOM, review model/media/asset
+rights separately.
+=== PAGE 18 ===
+AYAT  /  PERSONAL INTELLIGENCE MASTER BUILD SPECIFICATION  •  16 DEC 2026
+Made by Tarik  |  Engineering baseline 18
+30. Backup, migration and data portability
+SQLite online backup, integrity_check, WAL/FK, consistent transactions and versioned migrations. Back up
+DB, config, skills, knowledge and release metadata; exclude credentials unless separately protected.
+Optional encrypted restic to owner-selected existing storage, no mandatory cloud. Restore into separate
+path, validate integrity and retrieval, test actual recovery and migration rollback. Export portable
+Markdown/JSON, user-owned data and retention choices. Last-known-good release, atomic pointer, crash
+markers and rollback compatible with data. Proposed daily snapshot RPO 24h and restore RTO 15min, to
+verify on target hardware. A backup is not proven merely by file existence. Do not sync live SQLite
+between devices or discard old data without approval.
+31. Canonical project tree, data and API contracts
+AYAT-new-personal/
+  PRD.md  CLAUDE.md  AGENTS.md  README.md
+  pyproject.toml  uv.lock  configs/default.toml
+  .claude/skills/  .claude/agents/
+  src/ayat/
+    bootstrap/  contracts/  brain/  models/
+    memory/  companion/  knowledge/  voice/
+    capabilities/  tools/  automation/  awareness/
+    communication/  environment/  entertainment/
+    evolution/  policy/  resources/  recovery/
+    api/  desktop/
+  mobile/  skills/builtin/  scripts/  packaging/
+  tests/unit/  integration/  e2e/  hardware/
+  tests/security/  performance/
+  docs/adr/  acceptance/  licenses/  runbooks/
+  .github/workflows/
+Runtime data under %LOCALAPPDATA%/AYAT, never Git: DBs, logs, secrets, private vault, model files,
+generated skill cache and recordings. Opt-in model downloads pinned with SHA-256, size, source/license;
+resume and uninstall. No nested upstream clones. Install scripts reviewable, no remote pipe-to-shell or
+blanket ExecutionPolicy bypass. Windows startup opt-in, native shortcut/icon, tray, doctor, stop, uninstall
+with retention choice. PyInstaller onedir preferred; verify packaged EXE clean install, restart, no orphan
+processes, offline start.
+Typed request: schema_version, request_id, correlation_id, actor/device, session, timestamp UTC, locale,
+scope and cancel token. TaskEnvelope includes objective, plan_version, dependencies, priority,
+lease/expiry, idempotency key, deadline, step budget and expected result. UserContext
+fact/value/category/source/time/confidence/sensitivity/consent/revision. CapabilityDescriptor and
+Invocation/Result carry schemas, risk, permission, resource/cost, attempt, actual evidence and retryability.
+Event seq/cursor, source/type/severity, redacted payload; reconnect snapshots and bounded stream.
+VoiceEvent device/turn/state/amplitude/transcript/generation ID. ProviderResult actual model, latency,
+quota/status/cancel. DeviceState capability/actual/readback/freshness. Alert source links,
+publication/event dates, region, confidence, expiry and delivery policy.
+SQLite tables: schema_migrations, settings, sessions, messages, personal_facts, memory_events,
+knowledge_docs, memory_fts, capabilities, skill_versions, skill_evaluations, provider_health, tasks,
+task_steps, schedules, outbox, approvals, audit_events, event_cursor, devices, device_state, paired_clients,
+awareness_sources, alerts, preferences, update_candidates, releases, backups, trace_spans. One writer,
+indexes, foreign keys, busy timeout, migrations and backup tests.
+=== PAGE 19 ===
+AYAT  /  PERSONAL INTELLIGENCE MASTER BUILD SPECIFICATION  •  16 DEC 2026
+Made by Tarik  |  Engineering baseline 19
+API plan: /v1/health, /ready, /doctor, /capabilities, /chat/stream, /turns/{id}/cancel, /voice/status,
+/voice/control, /memory, /tasks, /schedules, /approvals, /events, /providers, /skills, /awareness, /devices,
+/media, /calls, /pairing, /recovery. Define exact typed contracts and authorization before routes. No
+arbitrary command endpoint or unauthenticated LAN. Generate/validate client types against Python
+authority. Normal CI never sends actual messages, controls appliances or records owner audio.
+32. Development skills, tools and MCP selection
+Use project skills and read-only reviewers; select external tools by task, not install all. Inspect Claude Code
+version/help and official docs (https://code.claude.com/docs/en/overview, /skills, /sub-agents, /mcp,
+/hooks, /settings). Project-local approved config, no global auto-approval, --dangerously-skip-permissions,
+arbitrary filesystem MCP or tokens committed. Use scoped GitHub access, read-only research and
+independent review, no overlapping edits. If external skill unavailable, use local procedure. Claude itself is
+not guaranteed free and is never an AYAT runtime dependency.
+External development skill When to use
+Superpowers Planning, systematic debugging, TDD, review and evidence.
+GitHub Spec Kit Constitution, requirement-to-task planning and traceability.
+Anthropic Skills / Skill Creator Design, documents, create and evaluate scoped development skills.
+UI UX Pro Max Native UI information hierarchy, accessibility and visual quality, not web
+framework injection.
+Claude official plugins Select reviewed feature-development/review/security tools.
+Context Engineering Skills Memory, bounded context and evaluation.
+Agentic Awesome Skills / Vercel
+Skills
+Discover a specific missing skill, no bulk install.
+Agent Skills spec Portable SKILL.md conventions, not isolation.
+SkillsBench / Skill-Up Task-level evaluation rather than heading-count tests.
+Engineering job Tool and fallback
+Repo/navigation Git, ripgrep, Claude Read/Grep/Glob; pathlib/Select-String.
+GitHub gh, scoped GitHub MCP; verify exact permissions.
+Documentation Official docs/source, Context7 if eligible free.
+Code structure Tree-sitter, LibCST; AST.
+Environment uv, locked wheels; documented venv fallback.
+Lint/type Ruff, mypy or Pyright; Pydantic contracts.
+Unit/async pytest, pytest-asyncio; unittest/asyncio fixtures.
+Edge cases/coverage Hypothesis, Coverage.py.
+HTTP RESPX or localhost fixtures, label mock.
+Qt GUI pytest-qt / Qt Test; real native screenshots.
+=== PAGE 20 ===
+AYAT  /  PERSONAL INTELLIGENCE MASTER BUILD SPECIFICATION  •  16 DEC 2026
+Made by Tarik  |  Engineering baseline 20
+Engineering job Tool and fallback
+Browser/PWA Playwright, optional Playwright MCP/Chrome DevTools MCP.
+Windows UI pywinauto, native UIA; MSS consented screenshots.
+Audio sounddevice, FFmpeg, actual mic/speaker measurements.
+Profiling psutil, cProfile, tracemalloc, Windows counters.
+DB sqlite3 integrity_check, migrations, query plan.
+Security Gitleaks, pip-audit, Semgrep/Bandit, CycloneDX SBOM.
+MCP/skills MCP Inspector, SDK, Cisco Skill Scanner.
+Isolation Extism/Wasmtime or actual configured sandbox; block otherwise.
+Coding Claude local edits/tests; Aider/OpenHands only approved free gateway.
+Packaging PyInstaller, Inno Setup/NSIS optional, checksum.
+Updates/backup Git, Renovate reviewed lock changes, SQLite/restic.
+CI Windows GitHub Actions within verified allowance; local alternative.
+For each selected tool record canonical URL, revision, license, install docs, permission/egress, external
+costs, smoke test and actual activation. Hooks only after checking official schema; warn on forbidden
+paths, secret checks, quick targeted tests, no auto-approval or endless continuation. Hooks are helper
+checks, not runtime security.
+33. Custom Claude skills and specialist reviewers
+The last verified repository snapshot has the ten project skills below. Each is a scoped development
+workflow, not proof of runtime capability. Use them at the matching gate and create further skills only for
+demonstrated gaps.
+Skill Scope and mandatory output
+ayat-foundation Upstream, license, Windows wheels, one authority; ADR, lock and smoke
+test.
+ayat-brain Typed graph, provider failover, quota, cancellation and actual result.
+ayat-voice Real audio, echo, wake, barge-in, female Hinglish/Urdu; hardware evidence.
+ayat-native-ui Native Qt and live state, scaling, accessibility, actual controls.
+ayat-memory Provenance, scoped recall, correction, deletion, restart/export.
+ayat-capabilities Registry, discovery, MCP, isolation, new skill tests and rollback.
+ayat-connected-life Local sources, calls, devices, legal media, readback and fallback.
+ayat-security-recovery Threat tests, cost gate, secrets, backup, watchdog, resource.
+ayat-evolution Reproduce defect, candidate, compare, approve, activate/rollback.
+ayat-verify Actual exits/results, independent review, evidence, status/next gate.
+=== PAGE 21 ===
+AYAT  /  PERSONAL INTELLIGENCE MASTER BUILD SPECIFICATION  •  16 DEC 2026
+Made by Tarik  |  Engineering baseline 21
+Read-only reviewer Responsibility
+ayat-researcher Source/commit/license/docs, alternatives and uncertainty.
+ayat-architect Composition, contracts, duplicate authorities, ADR.
+ayat-voice-reviewer Physical audio tests, wake, echo, stale playback, bilingual quality.
+ayat-security-reviewer Permission bypass, secrets, injection, sandbox, cost and privacy.
+ayat-qa-reviewer Requirement-test mapping, actual effects, regressions, blockers.
+ayat-performance-reviewer Full process tree, RAM/CPU, lifecycle and measurement.
+ayat-ui-reviewer Native UI, accessibility, scaling, real state and failure display.
+Lead owns shared edits; reviewers return severity, precise file/line, evidence or uncertainty, minimal
+correction and test. No unsupported claims, no secrets, no conflicting shared edits. Separate worktree only
+for disjoint work; not sandbox. Use normal permissions. Review findings before promoting a gate.
+34. Implementation sequence and milestone gates
+M00-M11 are new engineering delivery gates, not a renumbering of historical 92 phases. Every gate
+requires actual evidence, test results and rollback. Read the full repo playbook. Deliver one connected slice
+at a time.
+M00 - Root foundation (P0)
+Audit Git root, upstream pinned sources/licenses and actual OS/hardware; map useful primitives; establish
+requirements ledger, ADRs, license/cost/stack matrix. Create pyproject, uv.lock, src/ayat package,
+.gitignore, safe defaults, minimal doctor/start/status/stop CLI, tests and Windows CI. Doctor reports
+Python/OS, RAM/disk/CPU, FTS5, devices and dependency health without secrets; no network unless
+requested. Gate: clean checkout, actual minimal core starts/stops twice, baseline tests and no extra service.
+Hardware absent -> HARDWARE_REQUIRED.
+M01 - Survival, security and recovery (P0)
+Single instance, authenticated local IPC, event bus, typed schemas, SQLite migrations and writer, DPAPI,
+approval/cost/resource gates, emergency stop. Durable scheduler/outbox, leases, idempotency and safe
+deterministic commands. Independent watchdog, bounded restart, crash safe mode and backup restore.
+Gate: second launch refuses/attaches, injected crash recovery, offline timer, expired approval/replay/paid
+route denied, actual restore and cancel.
+M02 - Unified brain (P0)
+Implement one LangGraph turn graph, context, routing, model facade, eligible OmniRoute/direct adapters
+and deterministic fallback. Optional local model only after benchmark. Test 401/403/429/5xx, timeout,
+quota, offline, bounded steps, tool authorization and cancellation. Gate: actual eligible provider round trip if
+configured, offline command, same graph/policy for all inputs, resume without duplicate effects, stale
+stream rejected.
+=== PAGE 22 ===
+AYAT  /  PERSONAL INTELLIGENCE MASTER BUILD SPECIFICATION  •  16 DEC 2026
+Made by Tarik  |  Engineering baseline 22
+M03 - Voice and native desktop (P0)
+Real mic to brain to actual speaker first. Benchmark selected STT/TTS, female Hinglish/Urdu, wake, VAD,
+echo and barge-in. Device reconnection, mute and push-to-talk. Native Qt reactive HUD, real events/tray,
+low-power, Windows shortcut and packaging. Gate: physical owner speech test, real wake/interrupt and
+no stale audio, device recovery, EXE without browser. Do not advance on false audio success.
+M04 - Personal understanding
+Provenance-aware facts, memory, retrieval, corrections, retention, persona continuity, goals, schedules and
+knowledge export. Legacy import opt-in/dry-run. Gate: add preference, restart, recall, correct, delete,
+verify search/export, privacy and quiet-hour tests.
+M05 - Universal capabilities (P0)
+One typed registry, three real safe builtins (scoped file read, local calculation, scheduled reminder), real
+MCP protocol fixture and approved live connector, discovery/index, isolated builder, functional skill
+evaluation and versioning. Gate: novel capability built/tested/registered/repeated after restart,
+malicious/paid skill blocked, rollback. No isolation -> explicit blocked, not completion.
+M06 - Professional execution
+Named Windows app/readback, browser/file, research, website development/actual artifact, documents,
+authorized communication and calendars. Scoped task, approvals, receipts, cancellation and resume. Gate:
+real tested portfolio artifact, actual scoped window/browser operation, approved messaging or exact
+blocker; no fabricated deployment.
+M07 - Awareness and recommendations
+Locality, official weather/local news, public permitted social/tech sources, freshness/dedup/cache, opt-in
+GPS, personalized ranking and notifications. Gate: actual source fetch plus fixture changes, stale/duplicate
+suppression, quiet hours, location revoke and offline fallback.
+M08 - Devices and media
+Device registry/local pairing, Haier TV/cast, owned speakers/lights where compatible, scenes and safety,
+lawful free TV/EPG/local media and fallback. Gate: real device readback/actual media or explicit hardware
+blocker; failure/reconnect, no unauthorized stream or unsafe routine.
+M09 - Mobile and calling
+Secure pairing/revoke, PWA, authenticated sessions, WebRTC audio and push invitation. Actual owner
+phone test; locked-screen push limitations, network loss and no duplicate calls. Gate: real supported
+call/invitation, revoke and cancel, zero-cost proof; no native phone guarantee.
+M10 - Evolution
+Redacted traces, OODA research, defect reproduction, tested candidate modification, benchmark,
+approval, backup, activate and rollback. Gate: injected problem -> diagnose -> repair candidate -> tested
+approved activation -> deliberately failed upgrade rollback. Protected policy/watchdog untouched.
+M11 - Production hardening (P0)
+92+18 mapping, full A01-A28 and actual Windows/hardware, 4GB full process-tree profile, 8/24h soak,
+security, cost/license, install/reinstall/uninstall, recovery drills. Owner release approval. All
+blocked/optional requirements explicitly separate from verified. Never imply all phases pass based on
+manifests or CI alone.
+=== PAGE 23 ===
+AYAT  /  PERSONAL INTELLIGENCE MASTER BUILD SPECIFICATION  •  16 DEC 2026
+Made by Tarik  |  Engineering baseline 23
+35. Mandatory engineering loop
+For each slice: inspect current source and Git state -> read requirement and tests -> reproduce
+problem/define observable result -> research current official docs and relevant tools -> plan interfaces,
+cost/license/risk/resources and rollback -> add failing regression or documented reproduction ->
+implement smallest coherent vertical path -> run actual targeted unit/integration/fault tests -> inspect
+failures and fix root cause -> regression test -> independent correctness/security/performance review ->
+fix findings -> measure actual resources -> verify actual effect and authorization -> update
+traceability/evidence/BUILD_STATE -> recoverable commit -> next earliest unmet gate. No conflicting
+parallel changes or endless retries. Preserve working voice, memory and security. P0
+voice/data/cost/security/single-authority failures block gate; P1 functional/recovery failures fix before
+promotion; P2 polish tracked. Do not claim every item is done; report precise blocker and safe partial result
+when required.
+Planned commands, to implement and validate in M00 (not existing today): uv sync --locked; uv run python
+-m ayat doctor/start/status/stop; uv run ruff check .; uv run ruff format --check .; chosen type checker; uv
+run pytest -q. Hardware/live suites explicitly marked and only enabled with owner consent. Normal CI uses
+fictitious fixtures and never contacts a real recipient or controls appliances. Verify the actual packaged
+Windows executable. Record exit codes, actual results, environment, lock digest, performance, source and
+rollback.
+=== PAGE 24 ===
+AYAT  /  PERSONAL INTELLIGENCE MASTER BUILD SPECIFICATION  •  16 DEC 2026
+Made by Tarik  |  Engineering baseline 24
+36. Final acceptance matrix
+ID Real verification gate
+A01 Clean Windows install, one runtime, start/stop twice, no browser or orphan worker.
+A02 All ingress same authority, graph/policy, durable session and cancellation.
+A03 Free routing and exhaustion; paid/unknown denied; safe alternative.
+A04 Offline deterministic local command, no Ollama.
+A05 Physical mic and speaker, both requested languages and owner verification.
+A06 Actual keyword wake and barge-in; no stale audio.
+A07 Personal memory recall, correction, deletion, restart, provenance.
+A08 Novel capability generated, isolated, tested, registered and repeated.
+A09 Actual MCP initialize/list/call/disconnect with scope.
+A10 Kill at checkpoint, resume without duplicate external effect.
+A11 Website artifact, tests, approved eligible preview/deploy.
+A12 Real Windows named-app readback and authorized browser task.
+A13 Authorized communication, recipient approval, receipt or truthful blocker.
+A14 Birthday/reminder time zone, catch-up and no duplicate sends.
+A15 Actual official local source, freshness, dedup, notification policy.
+A16 Owned compatible TV/light/speaker actual readback; unsupported blocked.
+A17 Authorized free stream or local media, no paid source, fallback.
+A18 Secure pair/revoke, actual supported call/invite, no paid trunk.
+A19 Injection/replay/path/SSRF/secret/sandbox/cost bypass denied.
+A20 Emergency stop and physical audio interrupt; audit and manual recovery.
+A21 Inject crash, restore verified backup and rollback bad update.
+A22 Measured total process tree on 4GB target and low-power degradation.
+A23 Reproduce fault, candidate repair, tests, approval and rollback.
+A24 Native controls actual effects or honest blocked status, privacy/accessibility.
+A25 Every 92 legacy requirement mapped to code, test and evidence/blocker.
+A26 8/24h soak, bounded resources, no duplicate side effects.
+A27 License and cost inventory for dependencies, models, voices, assets and media.
+A28 Owner accepts real female Hinglish/Urdu voice and companion experience.
+=== PAGE 25 ===
+AYAT  /  PERSONAL INTELLIGENCE MASTER BUILD SPECIFICATION  •  16 DEC 2026
+Made by Tarik  |  Engineering baseline 25
+These gates are requirements, not measured results. CI cannot substitute for physical microphone, speaker,
+wake, interruption, phone or owned devices. Verify actual operation, distinguish live, fixture and hardware
+evidence. Include failures in benchmark denominator; no invented tests or receipts. All original and
+extended requirements retained. Release only after mandatory gates pass or owner explicitly accepts a
+blocked dependency without labeling it verified.
+37. Documentation, progress and evidence governance
+Maintain docs/ARCHITECTURE.md, UPSTREAM_MATRIX.md, STACK_LOCK.md, LICENSE_MATRIX.md,
+COST_MATRIX.md, REQUIREMENTS_TRACEABILITY.md, BUILD_STATE.md, FEATURE_MATRIX.md,
+FALLBACK_MATRIX.md, SECURITY_MODEL.md, HARDWARE_ACCEPTANCE.md,
+PERFORMANCE_REPORT.md, RECOVERY_RUNBOOK.md, KNOWN_ISSUES.md and INSTALLATION.md.
+Add ADRs for substantive trade-offs and dependency changes. Keep private evidence out of public Git.
+Requirements states: PLANNED, IN_PROGRESS, IMPLEMENTED, CONNECTED, VERIFIED, BLOCKED,
+HARDWARE_REQUIRED, OPTIONAL_NOT_CONFIGURED. Implemented is not verified.
+Evidence record: requirement ID, milestone, commit, lockfile digest, actual OS/hardware, code/test path,
+test command, exit status, expected vs actual, redacted artifact/receipt and checksum,
+fixture/live/hardware classification, RAM/CPU/latency, cost/license, reviewer, limitation, rollback and next
+action. Use UTC time. Never fabricate logs or actual device claims. Update BUILD_STATE after each slice;
+resume earliest unmet requirement, not another rebuild. Keep known-good release and avoid destructive
+or forced pushes. The lead owns integration; independent review must be addressed before a gate is
+passed.
+38. Final instruction to Claude
+Understand all of AYAT as one connected personal assistant. Use OpenJarvis selectively as permissive
+technical reference, Mark-LVIII independently as experience reference, and the best reviewed open-source
+capability projects when they meet measured needs. Preserve one brain, memory, registry, scheduler,
+voice, permission authority and desktop. Never sacrifice real listening/speaking, privacy, resource budget,
+recovery or zero additional cost for visual effects or feature count. Make future technology replaceable
+without losing identity or data. Build actual working increments and test them. Where a feature cannot be
+achieved with available hardware, free services, permissions or isolation, document exact limitation and
+safe fallback rather than fake functionality.
+Begin M00 now if it is still the earliest unmet gate. Do not generate another planning-only project. Inspect
+the actual repository, use the committed PRD, engineering playbook, custom skills and reviewers,
+implement the next complete slice, test, fix and verify it. Continue only within authorized scope and
+available resources. The goal is one expressive, deeply personalized, capable, lightweight and resilient
+AYAT that supports the owner, learns new capabilities, manages work and life, understands relevant
+surroundings and remains useful through failures.
+AYAT - Made by Tarik.
+Appendix A. All 92 original backend requirements
+The following titles are preserved from the historical catalog at commit
+e4e082f85dd7542c65520a46a1e42708cb03150e. The primary engineering gate is the newer mapping
+used in the repository traceability ledger. Each entry starts PLANNED in this document; inspect live
+BUILD_STATE for current evidence. Requirements can span multiple gates. No legacy ID is renumbered or
+deleted. These are capabilities, not pages.
+=== PAGE 26 ===
+AYAT  /  PERSONAL INTELLIGENCE MASTER BUILD SPECIFICATION  •  16 DEC 2026
+Made by Tarik  |  Engineering baseline 26
+ID Original capability title Primary gate
+1 AYAT Core Application Foundation M00
+2 Unified AI Intelligence Engine M02
+3 Voice Input, Speech Recognition and Audio Foundation M03
+4 AYAT Identity, Personality and Emotion Model M03
+5 Long-Term Memory and User Context Foundation M04
+6 Natural Conversation and Turn-Taking M03
+7 Companion Emotion and Behavioral Expression M03
+8 Natural Speech Generation and Voice Identity M03
+9 Avatar, Face and Visual Presence Foundation M03
+10 Companion Presence and Proactive Interaction M03
+11 Research and Web Intelligence M06
+12 Reasoning, Planning and Task Decomposition M02
+13 Tool and Function-Calling Foundation M05
+14 Multi-Agent and Specialist Workforce M02
+15 Knowledge Retrieval and Context Assembly M04
+16 Task and Workflow Automation Engine M06
+17 Computer-Use and Desktop Automation Foundation M06
+18 Integrations and External Services Foundation M06
+19 Security, Privacy and Trust Foundation M01
+20 Configuration, Settings and User Control Center M00
+21 Multimodal Perception and Understanding M06
+22 Vision, OCR and Scene Understanding M06
+23 Wake Word and Hands-Free Activation M03
+24 Real-Time Event Bus and Reactive Runtime M01
+25 Notifications, Reminders and Personal Scheduling M04
+26 Personal Productivity and Knowledge Workspace M04
+27 Plugin, Skill and MCP Ecosystem M05
+28 Model Routing, Local Models and Provider Resilience M02
+29 Speech Quality, Pronunciation and Language Intelligence M03
+30 Avatar, 3D Interface and Visual Effects Engine M03
+=== PAGE 27 ===
+AYAT  /  PERSONAL INTELLIGENCE MASTER BUILD SPECIFICATION  •  16 DEC 2026
+Made by Tarik  |  Engineering baseline 27
+ID Original capability title Primary gate
+31 System Monitoring, Diagnostics and Self-Healing M01
+32 Multi-Device, Remote Access and Synchronization M09
+33 Self-Engineering, Repository Intelligence and Continuous Improvement M10
+34 AYAT Universal Travel, Navigation & Location Intelligence M07
+35 AYAT Universal News, Knowledge & Situational Awareness Engine M07
+36 Emergency Response & Personal Safety M01
+37 Home/Work Productivity M04
+38 File & Document Intelligence M06
+39 Email/Inbox Intelligence M06
+40 Calendar/Scheduling M04
+41 Social Media M06
+42 Content/Marketing M06
+43 Ecommerce/Marketplace M06
+44 Coding/App Development M06
+45 Data/Analytics M06
+46 Education/Research M06
+47 Smart Search/Personal Knowledge M04
+48 Creative/Media Studio M06
+49 Devices/Peripherals M08
+50 Desktop/OS Control M06
+51 Browser M06
+52 Integrations/Accounts M06
+53 Agent Marketplace M05
+54 Personalization/Companion M03
+55 Voice/Conversation M03
+56 Avatar/Visual M03
+57 Autonomous Research/Self-Improvement M10
+58 Automation/Workflow M06
+59 Security/Privacy/Trust M01
+60 Multi-Device/Portable M09
+=== PAGE 28 ===
+AYAT  /  PERSONAL INTELLIGENCE MASTER BUILD SPECIFICATION  •  16 DEC 2026
+Made by Tarik  |  Engineering baseline 28
+ID Original capability title Primary gate
+61 Complete Architecture Integration M00
+62 Complete Frontend Restoration M00
+63 Complete Backend Integration M00
+64 Complete Voice-to-Brain-to-Voice Loop M03
+65 Complete Tool, MCP & API Execution M05
+66 Complete Memory & Personalization Integration M04
+67 Complete Computer-Use Integration M06
+68 Complete Dashboard & Live Operations Center M11
+69 Complete Performance & Lightweight Optimization M11
+70 Complete Testing & Quality Assurance M11
+71 Complete Installation & Deployment M00
+72 Complete Documentation & Developer Handoff M00
+73 Complete GitHub & Release Management M00
+74 Complete Real-World Acceptance Testing M11
+75 FINAL AYAT COMPLETION & LAUNCH M11
+76 Hardware Profiler and Adaptive Capability Matrix M01
+77 Provider, API-Key, Voice and LLM Test Laboratory M02
+78 TV, Cinema, Display and Media Control Center M08
+79 Phone Pairing, Remote Control and Notifications M09
+80 Backup, Restore and Disaster Recovery M01
+81 Automatic Repair and Recovery Supervisor M01
+82 Daily Autonomous Research and Improvement Scheduler M10
+83 Secure Auto-Update, Release Channels and Rollback M10
+84 Capability-Based Redundant Providers and Failover M01
+85 Voice Quality, Listening and Hardware Acceptance Lab M03
+86 Personal Operations and Official Connector Pack M06
+87 Permission, Trusted Device and Action Approval Center M01
+88 Privacy, Data Portability and Retention Center M01
+89 Production Hardening, Soak Tests and Long-Run Reliability M11
+90 AYAT Evolution Governance and Complete Delivery M10
+=== PAGE 29 ===
+AYAT  /  PERSONAL INTELLIGENCE MASTER BUILD SPECIFICATION  •  16 DEC 2026
+Made by Tarik  |  Engineering baseline 29
+ID Original capability title Primary gate
+91 Optional Smart Home, IoT and Physical Environment Integration M08
+92 AI Coding-Agent Workforce, AYAT Skill Library and Build-Time
+Intelligence
+M05
+Full historical purposes and mapping are available in the committed traceability document: https://github.c
+om/tarikk786786/AYAT-new-personal/blob/main/docs/REQUIREMENTS_TRACEABILITY.md . M00 is
+the start of work on foundational integration/install requirements; final acceptance remains M11.
+Appendix B. 18 extended requirements
+ID Requirement Gate / acceptance
+EXT-01 Zero additional mandatory spend; deny unknown pricing M01/M02; A03,A27
+EXT-02 Five intelligence levels; deterministic offline backup M02; A02,A04
+EXT-03 Graceful fallback for every critical capability M01-M11; relevant
+A03-A26
+EXT-04 Personal context provenance and editable memory M04; A07,A28
+EXT-05 Real skill creation and comparative evaluation M05; A08
+EXT-06 Large-scale discovery without artificial ceiling or fake counts M05; A08,A09
+EXT-07 Event-driven proactive local/social awareness M07; A15
+EXT-08 Free paired phone internet calling/invitation fallback M09; A18
+EXT-09 Local-first smart devices, no mandatory new hardware M08; A16
+EXT-10 Authorized free TV/media and lawful alternatives M08; A17
+EXT-11 Independent watchdog, protected recovery, rollback M01/M10;
+A20,A21,A23
+EXT-12 Replaceable standard interfaces and source provenance M00/M10; A25,A27
+EXT-13 Actual 4 GB resource governor; one heavy worker M01/M11; A22,A26
+EXT-14 Native Windows desktop, no browser prerequisite M03; A01,A24
+EXT-15 Natural female Hinglish/Urdu; no silent fallback M03; A05,A06,A28
+EXT-16 Real authorization and verified outcomes M01-M11; relevant
+A09-A24
+EXT-17 Original identity, no competing assistant M00-M11; A01,A02
+EXT-18 Consent, privacy and revoke for location/camera/phone M07/M09;
+A15,A18,A19
+=== PAGE 30 ===
+AYAT  /  PERSONAL INTELLIGENCE MASTER BUILD SPECIFICATION  •  16 DEC 2026
+Made by Tarik  |  Engineering baseline 30
+Appendix C. GitHub and documentation reference directory
+These URLs are research and integration candidates gathered in prior planning. The main upstream licenses
+and revisions were inspected in the earlier GitHub audit. Other candidate links, versions, current
+availability, licensing and cost require implementation-time verification; do not assume every repository is a
+supported production dependency. Inspect source, use official instructions and lock selected versions.
+Personal assistants and intelligence
+• OpenJarvis: https://github.com/open-jarvis/OpenJarvis
+• Mark-LVIII: https://github.com/FatihMakes/Mark-LVIII
+• Mark-LVI: https://github.com/FatihMakes/Mark-LVI
+• Historical AYAT: https://github.com/tarikk786786/AYAT-by-google
+• Hermes Agent: https://github.com/NousResearch/hermes-agent
+• nanobot: https://github.com/HKUDS/nanobot
+• OpenClaw: https://github.com/openclaw/openclaw
+• AIRi: https://github.com/moeru-ai/airi
+• Sentient: https://github.com/existence-master/Sentient
+• Moltis: https://github.com/moltis-org/moltis
+• IronClaw: https://github.com/nearai/ironclaw
+• Agent Zero: https://github.com/agent0ai/agent-zero
+• PicoClaw: https://github.com/sipeed/picoclaw
+• ZeroClaw: https://github.com/zeroclaw-labs/zeroclaw
+• Leon: https://github.com/leon-ai/leon
+• InfiniBot (source-available review): https://infinibotos.com/
+• LangGraph: https://github.com/langchain-ai/langgraph
+• Deep Agents: https://github.com/langchain-ai/deepagents
+• OmniRoute: https://github.com/cheaper-inference/OmniRoute
+• llama.cpp: https://github.com/ggml-org/llama.cpp
+• Qwen3-0.6B GGUF: https://huggingface.co/Qwen/Qwen3-0.6B-GGUF
+• DSPy: https://github.com/stanfordnlp/dspy
+• GEPA: https://github.com/gepa-ai/gepa
+• River: https://github.com/online-ml/river
+• Z3: https://github.com/Z3Prover/z3
+• SymPy: https://github.com/sympy/sympy
+• OR-Tools: https://github.com/google/or-tools
+Memory and skills
+• LangMem: https://github.com/langchain-ai/langmem
+• Hindsight: https://github.com/vectorize-io/hindsight
+• Honcho: https://github.com/plastic-labs/honcho
+• Graphiti: https://github.com/getzep/graphiti
+• Basic Memory: https://github.com/basicmachines-co/basic-memory
+• OpenSelf: https://github.com/Open-Self/Open-Self
+• memU: https://github.com/NevaMind-AI/memU
+• sqlite-vec: https://github.com/asg017/sqlite-vec
+• FastEmbed: https://github.com/qdrant/fastembed
+=== PAGE 31 ===
+AYAT  /  PERSONAL INTELLIGENCE MASTER BUILD SPECIFICATION  •  16 DEC 2026
+Made by Tarik  |  Engineering baseline 31
+• Logseq: https://github.com/logseq/logseq
+• SkillNet: https://github.com/zjunlp/SkillNet
+• Agent Skills: https://github.com/agentskills/agentskills
+• Vercel Skills: https://github.com/vercel-labs/skills
+• Skill Creator: https://github.com/anthropics/skills/tree/main/skills/skill-creator
+• Skill-Up: https://github.com/alibaba/skill-up
+• SkillWeaver: https://github.com/OSU-NLP-Group/SkillWeaver
+• SkillsBench: https://github.com/benchflow-ai/skillsbench
+• MCP Registry: https://github.com/modelcontextprotocol/registry
+• MCP Python SDK: https://github.com/modelcontextprotocol/python-sdk
+• FastMCP: https://github.com/jlowin/fastmcp
+• Skill Scanner: https://github.com/cisco-ai-defense/skill-scanner
+• Tantivy Python: https://github.com/quickwit-oss/tantivy-py
+• OpenHands SDK: https://github.com/OpenHands/software-agent-sdk
+• Aider: https://github.com/Aider-AI/aider
+• Extism: https://github.com/extism/extism
+• Wasmtime Python: https://github.com/bytecodealliance/wasmtime-py
+Voice and perception
+• sounddevice: https://github.com/spatialaudio/python-sounddevice
+• Sherpa-ONNX: https://github.com/k2-fsa/sherpa-onnx
+• Faster-Whisper: https://github.com/SYSTRAN/faster-whisper
+• whisper.cpp: https://github.com/ggml-org/whisper.cpp
+• Silero VAD: https://github.com/snakers4/silero-vad
+• openWakeWord: https://github.com/dscripka/openWakeWord
+• Piper: https://github.com/OHF-Voice/piper1-gpl
+• Pipecat: https://github.com/pipecat-ai/pipecat
+• RNNoise: https://github.com/xiph/rnnoise
+• MediaPipe: https://github.com/google-ai-edge/mediapipe
+• OpenCV: https://github.com/opencv/opencv
+• RapidOCR: https://github.com/RapidAI/RapidOCR
+• MSS: https://github.com/BoboTiG/python-mss
+Awareness and communication
+• World Monitor: https://github.com/koala73/worldmonitor
+• Crucix: https://github.com/calesthio/Crucix
+• OpenWatch India: https://github.com/d-rohan-web/openwatch
+• TrendRadar: https://github.com/sansan0/TrendRadar
+• Signalplane: https://github.com/sebsebli/signalplane
+• SearXNG: https://github.com/searxng/searxng
+• RSSHub: https://github.com/DIYgod/RSSHub
+• Feedparser: https://github.com/kurtmckee/feedparser
+• Trafilatura: https://github.com/adbar/trafilatura
+• Geopy: https://github.com/geopy/geopy
+• H3: https://github.com/uber/h3-py
+=== PAGE 32 ===
+AYAT  /  PERSONAL INTELLIGENCE MASTER BUILD SPECIFICATION  •  16 DEC 2026
+Made by Tarik  |  Engineering baseline 32
+• RapidFuzz: https://github.com/rapidfuzz/RapidFuzz
+• OwnTracks iOS: https://github.com/owntracks/ios
+• MapLibre: https://github.com/maplibre/maplibre-gl-js
+• Globe.gl: https://github.com/vasturiano/globe.gl
+• AgentRing: https://github.com/mutonby/agentring
+• Hermes Call: https://github.com/Quavon-dev/hermes-call
+• aiortc: https://github.com/aiortc/aiortc
+• LiveKit: https://github.com/livekit/livekit
+• coturn: https://github.com/coturn/coturn
+• ntfy: https://github.com/binwiederhier/ntfy
+• WireGuard organization: https://github.com/WireGuard
+• Telegram Python: https://github.com/python-telegram-bot/python-telegram-bot
+• Syncthing: https://github.com/syncthing/syncthing
+• IMD Bhubaneswar: https://mausam.imd.gov.in/bhubaneswar/
+• NDMA Sachet: https://sachet.ndma.gov.in/
+• Balasore district: https://balasore.odisha.gov.in/
+Smart home and entertainment
+• Home Assistant: https://github.com/home-assistant/core
+• Matter: https://github.com/project-chip/connectedhomeip
+• ESPHome: https://github.com/esphome/esphome
+• Tasmota: https://github.com/arendst/Tasmota
+• Zigbee2MQTT: https://github.com/Koenkk/zigbee2mqtt
+• Paho MQTT: https://github.com/eclipse-paho/paho.mqtt.python
+• Mosquitto: https://github.com/eclipse-mosquitto/mosquitto
+• TinyTuya: https://github.com/jasonacox/tinytuya
+• Python Kasa: https://github.com/python-kasa/python-kasa
+• AndroidTVRemote2: https://github.com/tronikos/androidtvremote2
+• PyChromecast: https://github.com/home-assistant-libs/pychromecast
+• Bleak: https://github.com/hbldh/bleak
+• Pycaw: https://github.com/AndreMiras/pycaw
+• SoCo: https://github.com/SoCo/SoCo
+• Zeroconf: https://github.com/python-zeroconf/python-zeroconf
+• WLED: https://github.com/wled/WLED
+• Broadlink: https://github.com/mjg59/python-broadlink
+• IPTV-org (discovery): https://github.com/iptv-org/iptv
+• IPTV EPG: https://github.com/iptv-org/epg
+• Nexonic IPTV (discovery candidate): https://github.com/nexonic-technologies/nexonic-iptv
+• Kodi: https://github.com/xbmc/xbmc
+• OpenTV (verify candidate): https://github.com/opentvproject/opentv
+• VLC: https://github.com/videolan/vlc
+• mpv: https://github.com/mpv-player/mpv
+• Jellyfin: https://github.com/jellyfin/jellyfin
+• Music Assistant: https://github.com/music-assistant/server
+• hls.js: https://github.com/video-dev/hls.js
+=== PAGE 33 ===
+AYAT  /  PERSONAL INTELLIGENCE MASTER BUILD SPECIFICATION  •  16 DEC 2026
+Made by Tarik  |  Engineering baseline 33
+• Official Prasar Bharati WAVES: https://prasarbharati.gov.in/en/waves/
+Engineering skills and development tools
+• Superpowers: https://github.com/obra/superpowers
+• Spec Kit: https://github.com/github/spec-kit
+• Anthropic Skills: https://github.com/anthropics/skills
+• Claude official plugins: https://github.com/anthropics/claude-plugins-official
+• UI UX Pro Max: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+• Context Engineering Skills: https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering
+• Agentic Awesome Skills: https://github.com/sickn33/agentic-awesome-skills
+• GitHub CLI: https://github.com/cli/cli
+• GitHub MCP: https://github.com/github/github-mcp-server
+• Context7: https://github.com/upstash/context7
+• ripgrep: https://github.com/BurntSushi/ripgrep
+• uv: https://github.com/astral-sh/uv
+• Tree-sitter: https://github.com/tree-sitter/tree-sitter
+• LibCST: https://github.com/Instagram/LibCST
+• Ruff: https://github.com/astral-sh/ruff
+• mypy: https://github.com/python/mypy
+• Pyright: https://github.com/microsoft/pyright
+• pytest: https://github.com/pytest-dev/pytest
+• pytest-asyncio: https://github.com/pytest-dev/pytest-asyncio
+• Hypothesis: https://github.com/HypothesisWorks/hypothesis
+• Coverage.py: https://github.com/nedbat/coveragepy
+• RESPX: https://github.com/lundberg/respx
+• pytest-qt: https://github.com/pytest-dev/pytest-qt
+• Playwright: https://github.com/microsoft/playwright
+• Playwright MCP: https://github.com/microsoft/playwright-mcp
+• Chrome DevTools MCP: https://github.com/ChromeDevTools/chrome-devtools-mcp
+• pywinauto: https://github.com/pywinauto/pywinauto
+• psutil: https://github.com/giampaolo/psutil
+• FFmpeg: https://github.com/FFmpeg/FFmpeg
+• pypdf: https://github.com/py-pdf/pypdf
+• python-docx: https://github.com/python-openxml/python-docx
+• openpyxl: https://openpyxl.readthedocs.io/
+• Polars: https://github.com/pola-rs/polars
+• MarkItDown: https://github.com/microsoft/markitdown
+• Docling: https://github.com/docling-project/docling
+• Gitleaks: https://github.com/gitleaks/gitleaks
+• pip-audit: https://github.com/pypa/pip-audit
+• Semgrep: https://github.com/semgrep/semgrep
+• Bandit: https://github.com/PyCQA/bandit
+• CycloneDX Python: https://github.com/CycloneDX/cyclonedx-python
+• OWASP ZAP: https://github.com/zaproxy/zaproxy
+• Nuclei: https://github.com/projectdiscovery/nuclei
+=== PAGE 34 ===
+AYAT  /  PERSONAL INTELLIGENCE MASTER BUILD SPECIFICATION  •  16 DEC 2026
+Made by Tarik  |  Engineering baseline 34
+• MCP Inspector: https://github.com/modelcontextprotocol/inspector
+• PyInstaller: https://github.com/pyinstaller/pyinstaller
+• Renovate: https://github.com/renovatebot/renovate
+• restic: https://github.com/restic/restic
+Appendix D. Start and resume instructions for Claude Code
+Clone into a new folder only if not already cloned. Run normal permissions. For an existing clone, inspect
+and preserve local changes before updating documentation.
+git clone https://github.com/tarikk786786/AYAT-new-personal.git
+cd AYAT-new-personal
+git status --short
+git remote -v
+claude
+Copy-ready entry prompt
+Act as the principal architect and lead engineer for AYAT-new-personal. Read this PDF and the entire
+committed PRD.md, CLAUDE.md, AGENTS.md, docs/IMPLEMENTATION_PLAYBOOK.md,
+docs/ENGINEERING_TOOLS.md, docs/REQUIREMENTS_TRACEABILITY.md, docs/BUILD_STATE.md,
+docs/START_CLAUDE.md and project skills/reviewers. Understand the complete product before coding.
+Use OpenJarvis selectively under compatible licensing and Mark-LVIII as independently implemented
+experience reference. Research actual source, choose only necessary verified free tools, and build one
+connected Windows assistant, not another application or plan. Use Superpowers, Spec Kit, appropriate
+custom skills, official docs, scoped MCP and independent review where available. Implement the earliest
+unverified milestone, run actual tests, fix failures at root, measure, verify authorization and cost, update
+evidence, checkpoint and continue within scope. Protect real female Hinglish/Urdu voice, one brain, one
+memory authority, one registry, 4 GB target, no Ollama and INR 0 additional spend. Never claim hardware
+verification from mocks or fabricate success. Implement safe lightweight fallback or explicitly document
+blockers. Do not change old AYAT or DAZY. Begin M00 if still pending.
+Repository and primary evidence links
+• Canonical repository: https://github.com/tarikk786786/AYAT-new-personal
+• Master PRD: https://github.com/tarikk786786/AYAT-new-personal/blob/main/PRD.md
+• Claude instructions: https://github.com/tarikk786786/AYAT-new-personal/blob/main/CLAUDE.md
+• Engineering playbook:
+https://github.com/tarikk786786/AYAT-new-personal/blob/main/docs/IMPLEMENTATION_PLAYBOOK.md
+• Engineering tools:
+https://github.com/tarikk786786/AYAT-new-personal/blob/main/docs/ENGINEERING_TOOLS.md
+• Requirements:
+https://github.com/tarikk786786/AYAT-new-personal/blob/main/docs/REQUIREMENTS_TRACEABILITY.md
+• Build state: https://github.com/tarikk786786/AYAT-new-personal/blob/main/docs/BUILD_STATE.md
+• Project skills: https://github.com/tarikk786786/AYAT-new-personal/tree/main/.claude/skills
+• Reviewers: https://github.com/tarikk786786/AYAT-new-personal/tree/main/.claude/agents
+• OpenJarvis pinned source:
+https://github.com/open-jarvis/OpenJarvis/tree/69f66a83fa9dd2b2bc5f6f417fe0ed50fa9a82c0
+• Mark-LVIII pinned source:
+https://github.com/FatihMakes/Mark-LVIII/tree/87ae1c6c50acbbee19020fe646b0f04512a70635
+• Legacy catalog: https://github.com/tarikk786786/AYAT-by-google/blob/e4e082f85dd7542c65520a46a1e
+42708cb03150e/ayat_runtime/ayat/phases/catalog.py
+=== PAGE 35 ===
+AYAT  /  PERSONAL INTELLIGENCE MASTER BUILD SPECIFICATION  •  16 DEC 2026
+Made by Tarik  |  Engineering baseline 35
+Scope and status
+This is a consolidated, agent-executable PDF edition of the 38-section prompt, earlier architecture
+decisions and engineering package. It incorporates the original 92 requirement titles, 18 extensions, 28
+acceptance gates, all 12 milestones, custom skill and reviewer responsibilities and a linked tool directory. It
+is not a byte-for-byte export of every repository file or historical chat. The linked Markdown documents
+remain the authoritative editable engineering package. No code implementation, installation, current live
+repository change or physical hardware verification is performed by creating this PDF. Source candidates
+and benchmark targets must be validated during development. Preserve honest blocked states and the
+owner's ability to control, correct and stop AYAT.
