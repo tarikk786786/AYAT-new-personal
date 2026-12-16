@@ -1,5 +1,7 @@
 # AYAT — instructions for Claude Code
 
+**Current architecture:** Mark-LVIII is the sole intended application base. Read @docs/MARK_MIGRATION.md, @docs/SAME_APP_INTEGRATION.md and @docs/BRANDING.md before implementing any milestone; it overrides obsolete source layout and upstream decisions in older exported prompts. Keep one Qt main thread, one existing session loop and one policy-gated tool dispatch. Do not claim a source checkout is a working baseline.
+
 This is the single canonical AYAT-new-personal repository. Read @AGENTS.md and the following documents before making changes:
 - PRD.md (authoritative product contract; read the complete file at first onboarding)
 - docs/IMPLEMENTATION_PLAYBOOK.md (milestones and required tests)
@@ -22,3 +24,9 @@ Use project skills under .claude/skills and scoped subagents under .claude/agent
 One Python authority, brain, memory manager, tool registry, scheduler and native desktop. Python 3.12 initial target; no Ollama, mandatory GPU, paid runtime API, mandatory Docker/WSL/Node/Vite, separate competing agent, broad unattended permission or real-user-data fixture. Target 4GB Windows, CPU, free legitimate services, natural female Hinglish/Urdu voice, English UI. Zero additional mandatory spending; block unknown pricing. Private data, account credentials, camera, precise location, outgoing messages and physical effects require scopes and appropriate consent. No remote scripts piped to shell, no --dangerously-skip-permissions, no broad chmod/ACL, no disabled antivirus, no elevated install or destructive cleanup as a shortcut. Do not modify protected security/recovery authority autonomously.
 
 At completion report actual changed files, tests and exit status, real hardware evidence or explicit blocker, resource/cost delta, risks, rollback, and next gate. No fake done. Do not promise error-free code.
+
+## Companion configuration
+Read @docs/PERSONA.md and @configs/ayat_persona.json. Integrate this affectionate, knowledgeable Indian feminine AYAT style into the existing authoritative prompt, voice and settings contracts. Verify actual behavior and preserve transparent AI identity, user preferences and policy gates.
+
+## Native control center
+Read @docs/CONTROL_CENTER.md and @configs/settings_catalog.json. Include all existing and specified controls in the same native settings UI, map each to actual behavior, preserve existing config authority and enforce policy. No disconnected sliders or fake statuses.

@@ -1,5 +1,3 @@
 @echo off
-cd /d "%~dp0"
-echo Starting AYAT Personal Intelligence Dashboard...
-uv run python -m ayat start
-pause
+cd /d "C:\Users\tarik\Desktop\AYAT"
+start "" "dist\AYAT\AYAT.exe"
