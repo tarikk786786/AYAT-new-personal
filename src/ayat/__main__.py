@@ -1,4 +1,4 @@
-"""AYAT CLI entrypoint for doctor, start, status, stop."""
+"""AYAT CLI entrypoint for doctor, start, desktop, status, stop."""
 
 import sys
 import argparse
@@ -9,9 +9,10 @@ import psutil
 import webbrowser
 import threading
 import uvicorn
+from ayat.desktop.window import run_desktop_app
 
 def cmd_doctor() -> int:
-    print("=== AYAT System Doctor ===")
+    print("=== AYAT System Doctor (Mark-LVIII Foundation) ===")
     print(f"Python version: {platform.python_version()} ({sys.executable})")
     print(f"OS: {platform.system()} {platform.release()} ({platform.version()})")
 
@@ -38,7 +39,6 @@ def cmd_doctor() -> int:
 def cmd_start() -> int:
     print("Starting AYAT Personal Intelligence server on http://localhost:8000 ...")
 
-    # Open browser after a short delay
     def open_browser():
         import time
         time.sleep(1.0)
@@ -53,8 +53,13 @@ def cmd_start() -> int:
         return 1
     return 0
 
+def cmd_desktop() -> int:
+    print("Launching AYAT Native Desktop HUD (Mark-LVIII Foundation)...")
+    run_desktop_app()
+    return 0
+
 def cmd_status() -> int:
-    print("AYAT runtime status: Ready (FastAPI server available on port 8000).")
+    print("AYAT runtime status: Ready (FastAPI server on port 8000 & PyQt6 Native HUD available).")
     return 0
 
 def cmd_stop() -> int:
@@ -64,13 +69,15 @@ def cmd_stop() -> int:
 
 def main() -> int:
     parser = argparse.ArgumentParser(description="AYAT Personal Intelligence CLI")
-    parser.add_argument("command", choices=["doctor", "start", "status", "stop"], help="Command to execute")
+    parser.add_argument("command", choices=["doctor", "start", "desktop", "status", "stop"], help="Command to execute")
     args = parser.parse_args()
 
     if args.command == "doctor":
         return cmd_doctor()
     elif args.command == "start":
         return cmd_start()
+    elif args.command == "desktop":
+        return cmd_desktop()
     elif args.command == "status":
         return cmd_status()
     elif args.command == "stop":
