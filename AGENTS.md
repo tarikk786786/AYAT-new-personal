@@ -3,7 +3,7 @@
 Read PRD.md, docs/IMPLEMENTATION_PLAYBOOK.md, docs/ENGINEERING_TOOLS.md, docs/REQUIREMENTS_TRACEABILITY.md and docs/BUILD_STATE.md. PRD is authoritative for product requirements. This file applies to every coding agent.
 
 - Repository is tarikk786786/AYAT-new-personal. Do not modify historical AYAT or DAZY. Verify remote and working tree before changes. No duplicate runtime, nested clones or unexplained rewrites.
-- Use selectively licensed Apache-2.0 OpenJarvis primitives with provenance; Mark-LVIII is behavioral reference, not a wholesale fork or source of paid plugins. Keep original notices and review model-weight licenses independently.
+- Mark-LVIII at the pinned revision is the actual intended application baseline for personal noncommercial use; preserve copyright and license, review PyQt6 and assets separately. Read docs/MARK_MIGRATION.md before any code change. Do not run a second assistant or distribute a mixed-license derivative until reviewed.
 - One authority for tasks, memory, registry, policy, scheduling and voice. Temporary specialist workers are scoped and return typed results. Enforce permissions, resource and INR 0 cost policy before side effects.
 - Work in small reversible slices. Add actual tests, including failure paths and readback. Record real evidence. No simulated integration reported as live. No production release without mandatory hardware tests.
 - User data stays private and local by default. No secrets, private memory or model weights in Git. Use typed contracts, bounded retries/timeouts and cancellation, idempotency/reconciliation, versioned migrations, backups, and a last-known-good release.

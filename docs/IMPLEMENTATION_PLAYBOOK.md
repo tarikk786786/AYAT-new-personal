@@ -2,7 +2,7 @@
 Version 1.0 | 2026-12-16 | Read with ../PRD.md. This document is a plan, not implementation or test evidence.
 
 ## 0. Execution method
-The new project is one native Windows personal assistant. Reuse reviewed Apache-2.0 OpenJarvis primitives selectively; independently implement Mark-LVIII behavior. Do not use upstream installers, copy noncommercial material, include unavailable paid plugins or import complete competing runtimes. Prefer minimal libraries and standard Python. Target Python 3.12 x64/uv/Windows 10-11; check actual OS/build/wheels and lock compatibility before selecting. No Ollama, GPU, mandatory Docker/WSL, paid API or mandatory Node runtime. Native PySide6 QPainter is initial shell; benchmark before adding QML or heavier effects. No browser is needed for desktop use; PWA only for optional mobile.
+The new project is one native Windows personal assistant. Use the pinned Mark-LVIII application as the sole intended runtime base for personal noncommercial use. Read MARK_MIGRATION.md first; baseline, license and preserve actual existing features before porting. Do not use unavailable paid plugins or start competing runtimes. Prefer minimal libraries and standard Python. Target Python 3.12 x64/uv/Windows 10-11; check actual OS/build/wheels and lock compatibility before selecting. No Ollama, GPU, mandatory Docker/WSL, paid API or mandatory Node runtime. Preserve native PyQt6 QPainter shell; benchmark before adding QML or heavier effects. No browser is needed for desktop use; PWA only for optional mobile.
 
 For EVERY work item:
 1. Identify PRD and legacy IDs and current behavior; inspect actual source, Git status and baseline test results.
@@ -23,6 +23,7 @@ These are target commands to implement/document during M00; do not claim they cu
 Exact arguments and package groups must be established in M00, with commands verified on installed versions.
 
 ## M00 — Bootstrap and provenance (P0)
+- First execute the source preparation and baseline steps in MARK_MIGRATION.md. The prior src/ayat scaffold is not the runtime; retire its entrypoint only after capability mapping. Preserve upstream threading and smoke tests.
 Objective: a clean source tree, reproducible Windows-native core and no duplicate authority.
 - Audit both pinned upstream trees, license and dependency graph; map relevant primitives (registry, inference abstraction, skills, trace, memory, voice UX) to AYAT contracts; make independent behavior requirements for Mark. Record source file/revision/license and reasons, never copy premium plugins.
 - Inspect legacy 92-catalog and PRD; create requirement ledger, ADRs, dependency lock, SBOM/license matrix, cost matrix, hardware checklist. Keep historical repo read-only. Confirm new project is the actual git remote.
@@ -51,7 +52,7 @@ Gate: text round trip actual eligible provider where configured, deterministic f
 - Benchmark one STT (Faster-Whisper INT8 or Sherpa-ONNX), one offline female TTS (licensed Piper/Sherpa voices) and real wake-word candidate. Do not install all alternatives; retain fallback metadata. Verify Hindi-English code-switching and Urdu, Roman display, no male/English-only fallback. Gemini Live only if verified free and compatible.
 - Silero VAD, echo guard, push-to-talk, real wake word, physical barge-in stops output and generation; cancel queues and reject stale PCM. Handle device loss, Bluetooth, sleep/wake, noise and re-enumeration. Configurable mic/speaker, gain, speed, sensitivity, mute, push-to-talk.
 - Persona identity AYAT, female Indian/Pakistani voice, natural caring Muslim-inspired respectful tone, no real-human/consciousness claims, no manipulative behavior. Build actual greeting and context test. Don't infer mood as certain.
-- Native PySide6 UI: original purple HUD with live waveform/particles, arc and telemetry; command input, task status, actual event stream, stop/mute and tray. Use software rendering first; accessibility, low-motion and monitor/TV fullscreen. No duplicated frontend or fabricated activity. Add low-power interface before optional animation. Use Qt tests and actual screenshots, not web-only review.
+- Existing native PyQt6 UI: original purple HUD with live waveform/particles, arc and telemetry; command input, task status, actual event stream, stop/mute and tray. Use software rendering first; accessibility, low-motion and monitor/TV fullscreen. No duplicated frontend or fabricated activity. Add low-power interface before optional animation. Use Qt tests and actual screenshots, not web-only review.
 - Initial packaging: uv locked env, PyInstaller onedir, Start menu/Desktop shortcut, opt-in login startup; stop/shutdown/uninstall with data retention. No disabling OS protections.
 Gate: real physical mic/speaker both languages, owner voice acceptance, real wake and interrupt, no stale playback, sleep/reconnect, packaged EXE opens without browser. Use PRD targets as hypotheses, measure P95 and false wakes; actual hardware required, not mocked.
 
