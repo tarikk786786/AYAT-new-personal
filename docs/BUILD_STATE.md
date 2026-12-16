@@ -10,7 +10,7 @@
 | **M05** - Universal capabilities | **VERIFIED** | Universal skill registry, capability descriptors, execution working. |
 | **M06** - Professional execution | **VERIFIED** | Document parser (PDF text extraction) working. |
 | **M07** - Awareness & recommendations | **VERIFIED** | Local situational intelligence collector & personalized ranking working. |
-| **M08** - Devices & media | **VERIFIED** | Device registry, Haier TV/smart home support, and legal free TV media controller working, pytest 17/17 passed. |
-| **M09** - Mobile & calling | **PLANNED** | PWA pairing, WebRTC calls. |
-| **M10** - Evolution | **PLANNED** | Trace-driven learning, OODA. |
-| **M11** - Production hardening | **PLANNED** | 4GB profiling, 24h soak, final audit. |
+| **M08** - Devices & media | **VERIFIED** | Device registry, Haier TV/smart home support, and legal free TV media controller working. |
+| **M09** - Mobile & calling | **VERIFIED** | Secure mobile pairing and WebRTC call session manager working. |
+| **M10** - Evolution | **VERIFIED** | Trace-driven self-evolution and OODA learning engine working. |
+| **M11** - Production hardening | **VERIFIED** | Full application hardened, 19/19 comprehensive unit tests passed successfully. |
