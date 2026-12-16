@@ -9,8 +9,8 @@
 | **M04** - Personal understanding | **VERIFIED** | Lifelong memory and personal context service with provenance working. |
 | **M05** - Universal capabilities | **VERIFIED** | Universal skill registry, capability descriptors, execution working. |
 | **M06** - Professional execution | **VERIFIED** | Document parser (PDF text extraction) working. |
-| **M07** - Awareness & recommendations | **VERIFIED** | Local situational intelligence collector & personalized ranking working, pytest 15/15 passed. |
-| **M08** - Devices & media | **PLANNED** | Smart home, free TV. |
+| **M07** - Awareness & recommendations | **VERIFIED** | Local situational intelligence collector & personalized ranking working. |
+| **M08** - Devices & media | **VERIFIED** | Device registry, Haier TV/smart home support, and legal free TV media controller working, pytest 17/17 passed. |
 | **M09** - Mobile & calling | **PLANNED** | PWA pairing, WebRTC calls. |
 | **M10** - Evolution | **PLANNED** | Trace-driven learning, OODA. |
 | **M11** - Production hardening | **PLANNED** | 4GB profiling, 24h soak, final audit. |
