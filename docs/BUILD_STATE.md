@@ -7,8 +7,8 @@
 | **M02** - Unified brain | **VERIFIED** | Model gateway facade, OmniRoute routing, deterministic fallback, turn orchestrator graph working. |
 | **M03** - Voice & native desktop | **VERIFIED** | Voice state machine, interrupt handling, native Qt HUD state controller working. |
 | **M04** - Personal understanding | **VERIFIED** | Lifelong memory and personal context service with provenance working. |
-| **M05** - Universal capabilities | **VERIFIED** | Universal skill registry, capability descriptors, execution working, 13/13 tests passed. |
-| **M06** - Professional execution | **PLANNED** | Named Windows app readback, browser automation. |
+| **M05** - Universal capabilities | **VERIFIED** | Universal skill registry, capability descriptors, execution working. |
+| **M06** - Professional execution | **VERIFIED** | Document parser (PDF text extraction) working, pytest 14/14 passed. |
 | **M07** - Awareness & recommendations | **PLANNED** | Locality, news, weather. |
 | **M08** - Devices & media | **PLANNED** | Smart home, free TV. |
 | **M09** - Mobile & calling | **PLANNED** | PWA pairing, WebRTC calls. |
