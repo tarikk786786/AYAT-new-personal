@@ -34,3 +34,5 @@ For ordinary questions answer directly; for complex tasks plan, act through the 
 | PERS-10 | Actual native settings controls and measured low-power behavior; no extra resident brain. |
 
 Use pytest for configuration validation, prompt assembly, memory and policy regressions; pytest-qt and Windows UI automation for actual controls; representative Hindi/Urdu owner dialogue and physical audio for subjective voice acceptance. Do not mark these as verified from config files alone. Add evidence to the existing traceability and hardware reports.
+
+The full ten-slider Personality Lab and all settings sections are specified in CONTROL_CENTER.md and configs/settings_catalog.json. They extend these defaults, not a second config authority. All controls must have real behavior, persistence and evidence.

@@ -27,3 +27,6 @@ At completion report actual changed files, tests and exit status, real hardware 
 
 ## Companion configuration
 Read @docs/PERSONA.md and @configs/ayat_persona.json. Integrate this affectionate, knowledgeable Indian feminine AYAT style into the existing authoritative prompt, voice and settings contracts. Verify actual behavior and preserve transparent AI identity, user preferences and policy gates.
+
+## Native control center
+Read @docs/CONTROL_CENTER.md and @configs/settings_catalog.json. Include all existing and specified controls in the same native settings UI, map each to actual behavior, preserve existing config authority and enforce policy. No disconnected sliders or fake statuses.

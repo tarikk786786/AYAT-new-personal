@@ -1,0 +1,1085 @@
+{
+  "schema_version": 1,
+  "status": "design_only_not_connected",
+  "configuration_authority": "Existing Mark-LVIII config_manager and approved runtime services; catalog describes controls, not a second settings store.",
+  "default_precedence": "mandatory policy > validated user preference > approved persona/brand default > supported provider default",
+  "slider_range": {
+    "min": 0,
+    "max": 100,
+    "step": 5
+  },
+  "groups": [
+    {
+      "id": "personality",
+      "title": "Personality & companionship",
+      "integration": "Existing persona/prompt composition and memory/config manager",
+      "controls": [
+        {
+          "id": "personality.affection",
+          "label": "Affection",
+          "type": "slider",
+          "default_value": 80,
+          "behavior": "Style intensity; existing persona affection_level /100",
+          "status": "PLANNED"
+        },
+        {
+          "id": "personality.care",
+          "label": "Care",
+          "type": "slider",
+          "default_value": 95,
+          "behavior": "Warmth and supportive wording, not a claim of emotion",
+          "status": "PLANNED"
+        },
+        {
+          "id": "personality.understanding",
+          "label": "Understanding",
+          "type": "slider",
+          "default_value": 95,
+          "behavior": "Context-aware clarification and acknowledgment preference",
+          "status": "PLANNED"
+        },
+        {
+          "id": "personality.intelligence",
+          "label": "Intelligence preference",
+          "type": "slider",
+          "default_value": 100,
+          "behavior": "Reasoning thoroughness preference; resource governor and free policy cap actual inference",
+          "status": "PLANNED"
+        },
+        {
+          "id": "personality.respect",
+          "label": "Respectful formality",
+          "type": "slider",
+          "default_value": 100,
+          "behavior": "Courtesy/formality preference; baseline respect is mandatory at every setting",
+          "status": "PLANNED"
+        },
+        {
+          "id": "personality.playfulness",
+          "label": "Playfulness",
+          "type": "slider",
+          "default_value": 50,
+          "behavior": "Existing persona playfulness /100",
+          "status": "PLANNED"
+        },
+        {
+          "id": "personality.expressiveness",
+          "label": "Expressiveness",
+          "type": "slider",
+          "default_value": 70,
+          "behavior": "Existing persona expressiveness /100",
+          "status": "PLANNED"
+        },
+        {
+          "id": "personality.patience",
+          "label": "Patience",
+          "type": "slider",
+          "default_value": 95,
+          "behavior": "Response pacing and explanation style, not longer uncontrolled retries",
+          "status": "PLANNED"
+        },
+        {
+          "id": "personality.initiative",
+          "label": "Proactive assistance",
+          "type": "slider",
+          "default_value": 50,
+          "behavior": "Existing persona initiative /100; no opt-in or permission bypass",
+          "status": "PLANNED"
+        },
+        {
+          "id": "personality.professionalism",
+          "label": "Professionalism",
+          "type": "slider",
+          "default_value": 90,
+          "behavior": "Task-focused tone and structure",
+          "status": "PLANNED"
+        },
+        {
+          "id": "personality.mode",
+          "label": "Companion mode",
+          "type": "select",
+          "default_value": "affectionate_companion",
+          "behavior": "affectionate_companion | friendly | focused | professional | quiet",
+          "status": "PLANNED"
+        },
+        {
+          "id": "personality.address",
+          "label": "Preferred name",
+          "type": "text",
+          "default_value": "Tarik",
+          "behavior": "Owner-editable name; validate length; local only",
+          "status": "PLANNED"
+        },
+        {
+          "id": "personality.pet_names",
+          "label": "Affectionate names",
+          "type": "list",
+          "default_value": [
+            "jaan"
+          ],
+          "behavior": "Owner-approved terms; allow empty list",
+          "status": "PLANNED"
+        },
+        {
+          "id": "personality.pet_names_enabled",
+          "label": "Use affectionate names",
+          "type": "toggle",
+          "default_value": true,
+          "behavior": "User can disable instantly",
+          "status": "PLANNED"
+        },
+        {
+          "id": "personality.greeting",
+          "label": "Startup greeting",
+          "type": "toggle",
+          "default_value": true,
+          "behavior": "Once per session; no duplicate on reconnect",
+          "status": "PLANNED"
+        },
+        {
+          "id": "personality.check_ins",
+          "label": "Proactive check-ins",
+          "type": "toggle",
+          "default_value": false,
+          "behavior": "Explicit opt-in, frequency and quiet hours enforced",
+          "status": "PLANNED"
+        },
+        {
+          "id": "personality.check_in_interval",
+          "label": "Check-in interval (minutes)",
+          "type": "number",
+          "default_value": 180,
+          "behavior": "Bounded 30–1440; only when opted in",
+          "status": "PLANNED"
+        },
+        {
+          "id": "personality.quiet_hours",
+          "label": "Quiet hours",
+          "type": "schedule",
+          "default_value": null,
+          "behavior": "Owner-selected local hours; no unsolicited interruption",
+          "status": "PLANNED"
+        },
+        {
+          "id": "personality.verbosity",
+          "label": "Conversation detail",
+          "type": "select",
+          "default_value": "adaptive",
+          "behavior": "brief | adaptive | detailed",
+          "status": "PLANNED"
+        },
+        {
+          "id": "personality.reset",
+          "label": "Reset personality",
+          "type": "action",
+          "default_value": null,
+          "behavior": "Preview and restore approved defaults only; do not erase memory",
+          "status": "PLANNED"
+        }
+      ]
+    },
+    {
+      "id": "voice",
+      "title": "Voice & audio",
+      "integration": "main.py session; audio_devices, echo, wake_word, existing providers",
+      "controls": [
+        {
+          "id": "voice.mic",
+          "label": "Microphone",
+          "type": "device",
+          "default_value": null,
+          "behavior": "Enumerate actual input devices; selected or system default",
+          "status": "PLANNED"
+        },
+        {
+          "id": "voice.speaker",
+          "label": "Speaker",
+          "type": "device",
+          "default_value": null,
+          "behavior": "Enumerate actual output devices",
+          "status": "PLANNED"
+        },
+        {
+          "id": "voice.voice",
+          "label": "Female voice",
+          "type": "provider_voice",
+          "default_value": null,
+          "behavior": "Only verified female Hinglish/Urdu candidates; real preview",
+          "status": "PLANNED"
+        },
+        {
+          "id": "voice.spoken_language",
+          "label": "Spoken language",
+          "type": "select",
+          "default_value": "adaptive_hinglish_urdu",
+          "behavior": "hinglish | urdu | adaptive_hinglish_urdu",
+          "status": "PLANNED"
+        },
+        {
+          "id": "voice.speech_rate",
+          "label": "Speech speed",
+          "type": "number",
+          "default_value": 1,
+          "behavior": "Provider-supported bounds; show unsupported",
+          "status": "PLANNED"
+        },
+        {
+          "id": "voice.speech_pitch",
+          "label": "Voice pitch",
+          "type": "number",
+          "default_value": 0,
+          "behavior": "Provider-supported relative shift only, default natural",
+          "status": "PLANNED"
+        },
+        {
+          "id": "voice.volume",
+          "label": "Playback volume",
+          "type": "slider",
+          "default_value": 75,
+          "behavior": "Application volume only; real output level",
+          "status": "PLANNED"
+        },
+        {
+          "id": "voice.mic_gain",
+          "label": "Mic gain",
+          "type": "number",
+          "default_value": 1,
+          "behavior": "Device-supported safe gain; clip indicator",
+          "status": "PLANNED"
+        },
+        {
+          "id": "voice.vad",
+          "label": "VAD sensitivity",
+          "type": "slider",
+          "default_value": 65,
+          "behavior": "Map to selected engine calibrated bounds; actual microphone test",
+          "status": "PLANNED"
+        },
+        {
+          "id": "voice.noise",
+          "label": "Noise suppression",
+          "type": "toggle",
+          "default_value": true,
+          "behavior": "Actual supported adapter",
+          "status": "PLANNED"
+        },
+        {
+          "id": "voice.echo",
+          "label": "Echo guard",
+          "type": "toggle",
+          "default_value": true,
+          "behavior": "Do not disable required physical safety of barge-in silently",
+          "status": "PLANNED"
+        },
+        {
+          "id": "voice.barge",
+          "label": "Barge-in",
+          "type": "toggle",
+          "default_value": true,
+          "behavior": "Physical cancellation; existing controller",
+          "status": "PLANNED"
+        },
+        {
+          "id": "voice.wake",
+          "label": "Hey Ayat wake word",
+          "type": "toggle",
+          "default_value": false,
+          "behavior": "Enable only real validated keyword; opt-in mic",
+          "status": "PLANNED"
+        },
+        {
+          "id": "voice.push_to_talk",
+          "label": "Push-to-talk",
+          "type": "toggle",
+          "default_value": true,
+          "behavior": "Actual hotkey conflict and accessibility checks",
+          "status": "PLANNED"
+        },
+        {
+          "id": "voice.hotkey",
+          "label": "Push-to-talk key",
+          "type": "hotkey",
+          "default_value": null,
+          "behavior": "Validate conflict; owner choice",
+          "status": "PLANNED"
+        },
+        {
+          "id": "voice.mute",
+          "label": "Mute microphone",
+          "type": "toggle",
+          "default_value": false,
+          "behavior": "Immediate actual capture/stream stop; no fake UI",
+          "status": "PLANNED"
+        },
+        {
+          "id": "voice.test",
+          "label": "Test microphone and voice",
+          "type": "action",
+          "default_value": null,
+          "behavior": "Owner-triggered physical test; no raw recording retained",
+          "status": "PLANNED"
+        },
+        {
+          "id": "voice.voice_status",
+          "label": "Audio device and pipeline status",
+          "type": "status",
+          "default_value": null,
+          "behavior": "Actual current state, errors and reconnect",
+          "status": "PLANNED"
+        }
+      ]
+    },
+    {
+      "id": "appearance",
+      "title": "Appearance & animation",
+      "integration": "Existing gui/theme, gui/window, hud, reactor, avatar, Qt main-thread",
+      "controls": [
+        {
+          "id": "appearance.theme",
+          "label": "Theme",
+          "type": "select",
+          "default_value": "ayat_purple",
+          "behavior": "Approved existing themes plus custom palette",
+          "status": "PLANNED"
+        },
+        {
+          "id": "appearance.accent",
+          "label": "Accent color",
+          "type": "color",
+          "default_value": "#9F7AEA",
+          "behavior": "Contrast validation",
+          "status": "PLANNED"
+        },
+        {
+          "id": "appearance.background",
+          "label": "Background color",
+          "type": "color",
+          "default_value": "#100B1C",
+          "behavior": "Contrast validation",
+          "status": "PLANNED"
+        },
+        {
+          "id": "appearance.font_scale",
+          "label": "Text scale (%)",
+          "type": "number",
+          "default_value": 100,
+          "behavior": "80–150; layout clipping checks",
+          "status": "PLANNED"
+        },
+        {
+          "id": "appearance.layout",
+          "label": "Layout",
+          "type": "select",
+          "default_value": "original",
+          "behavior": "original | compact | cinema; preserve native UI",
+          "status": "PLANNED"
+        },
+        {
+          "id": "appearance.visual",
+          "label": "Visual centerpiece",
+          "type": "select",
+          "default_value": "reactive_core",
+          "behavior": "reactive_core | waveform | particles | existing_avatar | globe_if_supported | minimal",
+          "status": "PLANNED"
+        },
+        {
+          "id": "appearance.motion",
+          "label": "Animation intensity",
+          "type": "slider",
+          "default_value": 65,
+          "behavior": "Real renderer limits; never fabricate activity",
+          "status": "PLANNED"
+        },
+        {
+          "id": "appearance.fps",
+          "label": "Animation frame cap",
+          "type": "select",
+          "default_value": 30,
+          "behavior": "15 | 30 | 60 if measured resources permit",
+          "status": "PLANNED"
+        },
+        {
+          "id": "appearance.reduced_motion",
+          "label": "Reduced motion",
+          "type": "toggle",
+          "default_value": false,
+          "behavior": "Stop nonessential animation",
+          "status": "PLANNED"
+        },
+        {
+          "id": "appearance.opacity",
+          "label": "Window opacity",
+          "type": "slider",
+          "default_value": 100,
+          "behavior": "Clamp accessible minimum 70",
+          "status": "PLANNED"
+        },
+        {
+          "id": "appearance.monitor",
+          "label": "Display selection",
+          "type": "device",
+          "default_value": null,
+          "behavior": "Actual connected monitors",
+          "status": "PLANNED"
+        },
+        {
+          "id": "appearance.tv_mode",
+          "label": "55-inch TV / cinema mode",
+          "type": "toggle",
+          "default_value": false,
+          "behavior": "Existing fullscreen and scale; monitor choice",
+          "status": "PLANNED"
+        },
+        {
+          "id": "appearance.always_on_top",
+          "label": "Always on top",
+          "type": "toggle",
+          "default_value": false,
+          "behavior": "Native window flag",
+          "status": "PLANNED"
+        },
+        {
+          "id": "appearance.tray",
+          "label": "Minimize to tray",
+          "type": "toggle",
+          "default_value": true,
+          "behavior": "Tray restore/exit; no duplicate application",
+          "status": "PLANNED"
+        },
+        {
+          "id": "appearance.reset",
+          "label": "Reset appearance",
+          "type": "action",
+          "default_value": null,
+          "behavior": "Preview before reset; preserve all other settings",
+          "status": "PLANNED"
+        }
+      ]
+    },
+    {
+      "id": "models",
+      "title": "Brain, providers & intelligence",
+      "integration": "Existing providers/registry, core/gemini, task authority and OmniRoute adapter",
+      "controls": [
+        {
+          "id": "models.provider",
+          "label": "Preferred verified free provider",
+          "type": "provider",
+          "default_value": null,
+          "behavior": "Eligible providers only; no hardcoded availability",
+          "status": "PLANNED"
+        },
+        {
+          "id": "models.model",
+          "label": "Preferred model",
+          "type": "model",
+          "default_value": null,
+          "behavior": "Actual model availability and quota",
+          "status": "PLANNED"
+        },
+        {
+          "id": "models.api_key",
+          "label": "Provider API key",
+          "type": "secret",
+          "default_value": null,
+          "behavior": "Existing credential store; write-only input, masked display",
+          "status": "PLANNED"
+        },
+        {
+          "id": "models.endpoint",
+          "label": "Approved provider endpoint",
+          "type": "url",
+          "default_value": null,
+          "behavior": "Validate host and egress; deny unknown billing",
+          "status": "PLANNED"
+        },
+        {
+          "id": "models.routing",
+          "label": "Model routing mode",
+          "type": "select",
+          "default_value": "automatic_free",
+          "behavior": "automatic_free | approved_manual | offline_only",
+          "status": "PLANNED"
+        },
+        {
+          "id": "models.reasoning",
+          "label": "Reasoning effort",
+          "type": "select",
+          "default_value": "adaptive",
+          "behavior": "fast | adaptive | deep within actual limits",
+          "status": "PLANNED"
+        },
+        {
+          "id": "models.context_budget",
+          "label": "Context budget",
+          "type": "number",
+          "default_value": 4096,
+          "behavior": "Clamp to measured memory/model limits",
+          "status": "PLANNED"
+        },
+        {
+          "id": "models.timeout",
+          "label": "Model request timeout (seconds)",
+          "type": "number",
+          "default_value": 60,
+          "behavior": "5–180; bounded retries",
+          "status": "PLANNED"
+        },
+        {
+          "id": "models.offline_model",
+          "label": "Optional local model",
+          "type": "model",
+          "default_value": null,
+          "behavior": "License, disk and RAM check; explicit download",
+          "status": "PLANNED"
+        },
+        {
+          "id": "models.test",
+          "label": "Test connection",
+          "type": "action",
+          "default_value": null,
+          "behavior": "Real authorized free call or explicit blocked",
+          "status": "PLANNED"
+        },
+        {
+          "id": "models.health",
+          "label": "Provider health and quota",
+          "type": "status",
+          "default_value": null,
+          "behavior": "Actual measured results, timestamp and error",
+          "status": "PLANNED"
+        }
+      ]
+    },
+    {
+      "id": "memory",
+      "title": "Memory & privacy",
+      "integration": "Existing memory manager, config, SQLite/FTS5 migration",
+      "controls": [
+        {
+          "id": "memory.remember",
+          "label": "Remember approved preferences",
+          "type": "toggle",
+          "default_value": true,
+          "behavior": "Consent scope; no blanket private retention",
+          "status": "PLANNED"
+        },
+        {
+          "id": "memory.retention",
+          "label": "Conversation retention",
+          "type": "select",
+          "default_value": "owner_review",
+          "behavior": "off | session | owner_review | approved_days",
+          "status": "PLANNED"
+        },
+        {
+          "id": "memory.retention_days",
+          "label": "Retention days",
+          "type": "number",
+          "default_value": 30,
+          "behavior": "1–3650; only when approved_days",
+          "status": "PLANNED"
+        },
+        {
+          "id": "memory.private_session",
+          "label": "Private session",
+          "type": "toggle",
+          "default_value": false,
+          "behavior": "No durable conversation or derived memory writes",
+          "status": "PLANNED"
+        },
+        {
+          "id": "memory.knowledge_path",
+          "label": "Knowledge vault path",
+          "type": "path",
+          "default_value": null,
+          "behavior": "Owner selected safe directory; no duplicate writer",
+          "status": "PLANNED"
+        },
+        {
+          "id": "memory.review",
+          "label": "Review/correct/delete memory",
+          "type": "action",
+          "default_value": null,
+          "behavior": "Preview exact data; derived index cleanup; destructive approval",
+          "status": "PLANNED"
+        },
+        {
+          "id": "memory.export",
+          "label": "Export approved memory",
+          "type": "action",
+          "default_value": null,
+          "behavior": "Explicit destination; exclude secrets",
+          "status": "PLANNED"
+        },
+        {
+          "id": "memory.import",
+          "label": "Import approved backup",
+          "type": "action",
+          "default_value": null,
+          "behavior": "Dry-run migration, backup and consent",
+          "status": "PLANNED"
+        }
+      ]
+    },
+    {
+      "id": "skills",
+      "title": "Skills, MCP & tools",
+      "integration": "Existing action_loader/plugin_loader, approved MCP and capability registry",
+      "controls": [
+        {
+          "id": "skills.enabled_skills",
+          "label": "Enabled skills",
+          "type": "capability_list",
+          "default_value": [],
+          "behavior": "Only tested, approved capabilities",
+          "status": "PLANNED"
+        },
+        {
+          "id": "skills.discovery",
+          "label": "Skill discovery",
+          "type": "toggle",
+          "default_value": true,
+          "behavior": "Metadata only; no automatic execution",
+          "status": "PLANNED"
+        },
+        {
+          "id": "skills.auto_research",
+          "label": "Weekly capability research",
+          "type": "toggle",
+          "default_value": false,
+          "behavior": "Opt-in scheduler; bounded CPU/network",
+          "status": "PLANNED"
+        },
+        {
+          "id": "skills.auto_build",
+          "label": "Prepare capability candidates",
+          "type": "toggle",
+          "default_value": false,
+          "behavior": "Isolation and approval; no automatic production install",
+          "status": "PLANNED"
+        },
+        {
+          "id": "skills.mcp",
+          "label": "Manage MCP connections",
+          "type": "action",
+          "default_value": null,
+          "behavior": "Inspect/list/test/revoke scopes and secrets",
+          "status": "PLANNED"
+        },
+        {
+          "id": "skills.catalog",
+          "label": "Skill and tool catalog",
+          "type": "action",
+          "default_value": null,
+          "behavior": "Separate discovered/tested/enabled counts",
+          "status": "PLANNED"
+        },
+        {
+          "id": "skills.sandbox",
+          "label": "Isolation health",
+          "type": "status",
+          "default_value": null,
+          "behavior": "Actual isolation; block untrusted execution if unavailable",
+          "status": "PLANNED"
+        },
+        {
+          "id": "skills.test",
+          "label": "Test selected skill",
+          "type": "action",
+          "default_value": null,
+          "behavior": "Real safe fixture/integration with evidence",
+          "status": "PLANNED"
+        }
+      ]
+    },
+    {
+      "id": "automation",
+      "title": "Tasks, routines & awareness",
+      "integration": "Existing tasks/routines, scheduler and approved source adapters",
+      "controls": [
+        {
+          "id": "automation.notifications",
+          "label": "Notifications",
+          "type": "toggle",
+          "default_value": true,
+          "behavior": "Respect quiet hours and categories",
+          "status": "PLANNED"
+        },
+        {
+          "id": "automation.briefing",
+          "label": "Daily briefing",
+          "type": "toggle",
+          "default_value": false,
+          "behavior": "Owner schedules and source consent",
+          "status": "PLANNED"
+        },
+        {
+          "id": "automation.briefing_time",
+          "label": "Briefing time",
+          "type": "time",
+          "default_value": "08:00",
+          "behavior": "Local timezone, only if enabled",
+          "status": "PLANNED"
+        },
+        {
+          "id": "automation.timezone",
+          "label": "Timezone",
+          "type": "text",
+          "default_value": "Asia/Kolkata",
+          "behavior": "Validate IANA zone",
+          "status": "PLANNED"
+        },
+        {
+          "id": "automation.city",
+          "label": "Selected locality",
+          "type": "text",
+          "default_value": null,
+          "behavior": "Manual, owner-selected; no precise tracking",
+          "status": "PLANNED"
+        },
+        {
+          "id": "automation.location",
+          "label": "Paired location access",
+          "type": "toggle",
+          "default_value": false,
+          "behavior": "Scoped revocable opt-in",
+          "status": "PLANNED"
+        },
+        {
+          "id": "automation.topics",
+          "label": "Awareness interests",
+          "type": "list",
+          "default_value": [],
+          "behavior": "Owner-defined topics",
+          "status": "PLANNED"
+        },
+        {
+          "id": "automation.sources",
+          "label": "Approved sources",
+          "type": "source_list",
+          "default_value": [],
+          "behavior": "Real source provenance and terms",
+          "status": "PLANNED"
+        },
+        {
+          "id": "automation.polling",
+          "label": "Refresh interval (minutes)",
+          "type": "number",
+          "default_value": 30,
+          "behavior": "Bounded per source quota and resources",
+          "status": "PLANNED"
+        },
+        {
+          "id": "automation.routines",
+          "label": "Manage reminders and routines",
+          "type": "action",
+          "default_value": null,
+          "behavior": "Preview schedule and actual outcome",
+          "status": "PLANNED"
+        },
+        {
+          "id": "automation.calendar",
+          "label": "Authorized calendar accounts",
+          "type": "action",
+          "default_value": null,
+          "behavior": "Consent, scope and revoke",
+          "status": "PLANNED"
+        },
+        {
+          "id": "automation.history",
+          "label": "Task and notification history",
+          "type": "action",
+          "default_value": null,
+          "behavior": "Actual persisted events",
+          "status": "PLANNED"
+        }
+      ]
+    },
+    {
+      "id": "environment",
+      "title": "Camera, devices, TV & entertainment",
+      "integration": "Existing camera/screen/media actions and paired device adapters",
+      "controls": [
+        {
+          "id": "environment.camera",
+          "label": "Camera access",
+          "type": "toggle",
+          "default_value": false,
+          "behavior": "Explicit opt-in, visible indicator, stop actual capture",
+          "status": "PLANNED"
+        },
+        {
+          "id": "environment.camera_device",
+          "label": "Camera device",
+          "type": "device",
+          "default_value": null,
+          "behavior": "Actual enumeration",
+          "status": "PLANNED"
+        },
+        {
+          "id": "environment.camera_fps",
+          "label": "Camera FPS cap",
+          "type": "select",
+          "default_value": 5,
+          "behavior": "1 | 5 | 10; low-resource cap",
+          "status": "PLANNED"
+        },
+        {
+          "id": "environment.screen",
+          "label": "Screen access",
+          "type": "toggle",
+          "default_value": false,
+          "behavior": "Consent per session/scope; visible activity",
+          "status": "PLANNED"
+        },
+        {
+          "id": "environment.devices",
+          "label": "Pair/manage devices",
+          "type": "action",
+          "default_value": null,
+          "behavior": "Owned compatible devices, verified readback and revoke",
+          "status": "PLANNED"
+        },
+        {
+          "id": "environment.tv",
+          "label": "Haier Android TV pairing",
+          "type": "action",
+          "default_value": null,
+          "behavior": "Actual pairing and device command evidence",
+          "status": "PLANNED"
+        },
+        {
+          "id": "environment.media",
+          "label": "Manage approved media sources",
+          "type": "action",
+          "default_value": null,
+          "behavior": "Verify legality, region, available stream",
+          "status": "PLANNED"
+        },
+        {
+          "id": "environment.media_autoplay",
+          "label": "Autoplay media",
+          "type": "toggle",
+          "default_value": false,
+          "behavior": "Owner-approved sources and quiet hours",
+          "status": "PLANNED"
+        },
+        {
+          "id": "environment.scenes",
+          "label": "Configure scenes",
+          "type": "action",
+          "default_value": null,
+          "behavior": "Preview device effects and approvals",
+          "status": "PLANNED"
+        },
+        {
+          "id": "environment.device_status",
+          "label": "Device/media health",
+          "type": "status",
+          "default_value": null,
+          "behavior": "Live readback or stale/offline",
+          "status": "PLANNED"
+        }
+      ]
+    },
+    {
+      "id": "communication",
+      "title": "Phone & communication",
+      "integration": "Existing optional dashboard, pairing, communication adapter",
+      "controls": [
+        {
+          "id": "communication.remote",
+          "label": "Enable paired remote access",
+          "type": "toggle",
+          "default_value": false,
+          "behavior": "Authenticated TLS/private access only",
+          "status": "PLANNED"
+        },
+        {
+          "id": "communication.pair",
+          "label": "Pair phone",
+          "type": "action",
+          "default_value": null,
+          "behavior": "Cryptographic challenge and explicit confirmation",
+          "status": "PLANNED"
+        },
+        {
+          "id": "communication.revoke",
+          "label": "Revoke paired device",
+          "type": "action",
+          "default_value": null,
+          "behavior": "Revoke session/token; actual access test",
+          "status": "PLANNED"
+        },
+        {
+          "id": "communication.calls",
+          "label": "Internet-call invitations",
+          "type": "toggle",
+          "default_value": false,
+          "behavior": "Opt-in and supported channel only",
+          "status": "PLANNED"
+        },
+        {
+          "id": "communication.urgent",
+          "label": "Urgent calls/notifications",
+          "type": "toggle",
+          "default_value": false,
+          "behavior": "Explicit scope and schedule; no PSTN guarantee",
+          "status": "PLANNED"
+        },
+        {
+          "id": "communication.channels",
+          "label": "Authorized accounts/channels",
+          "type": "action",
+          "default_value": null,
+          "behavior": "Actual connector test and revoke; manual handoff if blocked",
+          "status": "PLANNED"
+        },
+        {
+          "id": "communication.status",
+          "label": "Connection and call status",
+          "type": "status",
+          "default_value": null,
+          "behavior": "Actual network/receipt/call state",
+          "status": "PLANNED"
+        }
+      ]
+    },
+    {
+      "id": "system",
+      "title": "Windows, performance & recovery",
+      "integration": "Native launcher, tray, resource governor, watchdog and backup",
+      "controls": [
+        {
+          "id": "system.power_mode",
+          "label": "Performance mode",
+          "type": "select",
+          "default_value": "adaptive",
+          "behavior": "adaptive | low_power | normal | recovery",
+          "status": "PLANNED"
+        },
+        {
+          "id": "system.heavy_workers",
+          "label": "Concurrent heavy workers",
+          "type": "number",
+          "default_value": 1,
+          "behavior": "Hard cap 1 on target 4GB hardware",
+          "status": "PLANNED"
+        },
+        {
+          "id": "system.startup",
+          "label": "Start with Windows",
+          "type": "toggle",
+          "default_value": false,
+          "behavior": "Owner opt-in; verify actual Windows startup entry",
+          "status": "PLANNED"
+        },
+        {
+          "id": "system.start_minimized",
+          "label": "Start minimized",
+          "type": "toggle",
+          "default_value": false,
+          "behavior": "Native launch/tray",
+          "status": "PLANNED"
+        },
+        {
+          "id": "system.shortcut",
+          "label": "Create/repair AYAT shortcut",
+          "type": "action",
+          "default_value": null,
+          "behavior": "Actual installed EXE, icon and correct working directory",
+          "status": "PLANNED"
+        },
+        {
+          "id": "system.backup_path",
+          "label": "Backup location",
+          "type": "path",
+          "default_value": null,
+          "behavior": "Owner-selected; no paid cloud",
+          "status": "PLANNED"
+        },
+        {
+          "id": "system.backup_schedule",
+          "label": "Backup schedule",
+          "type": "schedule",
+          "default_value": null,
+          "behavior": "Owner approval, retention and integrity check",
+          "status": "PLANNED"
+        },
+        {
+          "id": "system.backup",
+          "label": "Backup now",
+          "type": "action",
+          "default_value": null,
+          "behavior": "Actual consistent backup and verify",
+          "status": "PLANNED"
+        },
+        {
+          "id": "system.restore",
+          "label": "Restore backup",
+          "type": "action",
+          "default_value": null,
+          "behavior": "Preview, backup current data, explicit confirmation",
+          "status": "PLANNED"
+        },
+        {
+          "id": "system.update",
+          "label": "Check for updates",
+          "type": "action",
+          "default_value": null,
+          "behavior": "Review candidate; no automatic production activation",
+          "status": "PLANNED"
+        },
+        {
+          "id": "system.repair",
+          "label": "Diagnose / repair",
+          "type": "action",
+          "default_value": null,
+          "behavior": "Scoped, reversible fixes; approval for consequential changes",
+          "status": "PLANNED"
+        },
+        {
+          "id": "system.stop",
+          "label": "Emergency stop",
+          "type": "action",
+          "default_value": null,
+          "behavior": "Immediate actual cancel; always available",
+          "status": "PLANNED"
+        },
+        {
+          "id": "system.resources",
+          "label": "Actual process-tree RAM/CPU",
+          "type": "status",
+          "default_value": null,
+          "behavior": "Measured values, no hardcoded health",
+          "status": "PLANNED"
+        },
+        {
+          "id": "system.cost",
+          "label": "Zero additional mandatory spend",
+          "type": "status",
+          "default_value": 0,
+          "behavior": "Read-only enforcement; never disable from UI",
+          "status": "PLANNED"
+        },
+        {
+          "id": "system.permissions",
+          "label": "Manage permissions",
+          "type": "action",
+          "default_value": null,
+          "behavior": "Exact scopes, expiry, revoke and audit",
+          "status": "PLANNED"
+        },
+        {
+          "id": "system.reset",
+          "label": "Reset settings",
+          "type": "action",
+          "default_value": null,
+          "behavior": "Category preview, confirmation and backup; never delete personal data implicitly",
+          "status": "PLANNED"
+        }
+      ]
+    }
+  ]
+}

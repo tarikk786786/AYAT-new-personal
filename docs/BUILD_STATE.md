@@ -19,3 +19,5 @@ Date: 2026-12-16. Source audit of main at 605418805856e5e0cc945abb6db2381c818413
 Read MARK_MIGRATION.md. Preserve main and historical repositories. Source preparation is not a completed integration; no upstream source is imported by this commit.
 
 Persona configuration and acceptance refinements PERS-01–10 added. They are not wired or verified in a running application; actual native UI, prompt, memory and physical audio acceptance remain pending.
+
+Complete native settings catalog (125 proposed controls) and control center integration specification added. These are PLANNED UI metadata, not connected implementation or evidence. Verify actual imported Mark frontend and packaged application before marking any setting verified.
