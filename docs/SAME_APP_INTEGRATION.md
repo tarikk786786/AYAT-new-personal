@@ -32,3 +32,6 @@ Keep original Qt threading rules: one QApplication, main thread widgets, worker 
 4. Test before and after each edit: real voice both languages, interruption, wake, reconnect, existing UI controls, actual tool effects, persistence, permission/cost gates, resources and recovery. Reject any regression and restore last-known-good. Do not merge draft to main or publish derivative until license review and actual tests pass.
 
 All 92 original and 18 extended requirements remain mandatory. Do not mark verified until actual acceptance evidence exists.
+
+## Mandatory branding
+Apply docs/BRANDING.md and configs/ayat_brand.json in place across desktop, persona, mobile and packaging. Use AYAT — Made by Tarik / Super Genius Edition and the approved creator panel; preserve original attribution and working behavior. Do not use global blind renames.

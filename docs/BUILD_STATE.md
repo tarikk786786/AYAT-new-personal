@@ -17,3 +17,5 @@ Date: 2026-12-16. Source audit of main at 605418805856e5e0cc945abb6db2381c818413
 | M11 | PLANNED | All requirements, actual Windows evidence and package |
 
 Read MARK_MIGRATION.md. Preserve main and historical repositories. Source preparation is not a completed integration; no upstream source is imported by this commit.
+
+Branding defaults and source-level rebranding acceptance contract prepared. Same-app root import helper available. Neither the source import nor the actual UI/voice/packaging rebrand has been executed or verified. Main has received additional commits; reconcile useful changes locally without overwriting user work.

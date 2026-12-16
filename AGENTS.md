@@ -11,3 +11,5 @@ Read PRD.md, docs/IMPLEMENTATION_PLAYBOOK.md, docs/ENGINEERING_TOOLS.md, docs/RE
 - User voice contract: natural female Hinglish and Urdu, English UI, Roman script preference; warm respectful persona and honest AI identity. Preserve accessibility, quiet hours, privacy, manual controls and stop/mute.
 - No Ollama, mandatory paid subscriptions, bypassed access controls, unsandboxed generated code, automatic purchases, or arbitrary external publishing. Block if unavailable or unsafe.
 - Update evidence and BUILD_STATE after each slice, report blockers and rollback. Never push force or delete legacy repositories. Changes to protected permission or recovery mechanisms require separate owner approval.
+
+- Apply the complete AYAT identity through docs/BRANDING.md and configs/ayat_brand.json. Keep the same native frontend/backend; do not remove upstream attribution, invent creator credentials, or break data/voice compatibility.
