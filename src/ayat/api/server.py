@@ -1,10 +1,12 @@
-"""FastAPI backend server and web dashboard for AYAT."""
+"""FastAPI backend server, OpenJarvis-compatible API endpoints, and web dashboard for AYAT."""
 
-from fastapi import FastAPI
-from fastapi.responses import HTMLResponse
+from fastapi import FastAPI, Request
+from fastapi.responses import HTMLResponse, JSONResponse, StreamingResponse
 import platform
 import psutil
 import shutil
+import json
+import asyncio
 
 app = FastAPI(title="AYAT Personal Intelligence", version="0.1.0")
 
@@ -141,3 +143,67 @@ def dashboard():
 @app.get("/v1/health")
 def health():
     return {"status": "healthy", "service": "ayat-runtime"}
+
+# OpenJarvis & OpenAI-compatible endpoints
+@app.get("/api/models")
+@app.get("/v1/models")
+def list_models():
+    return {
+        "object": "list",
+        "data": [
+            {
+                "id": "ayat-local-brain",
+                "object": "model",
+                "owned_by": "ayat",
+                "permission": []
+            },
+            {
+                "id": "omniroute-free",
+                "object": "model",
+                "owned_by": "ayat",
+                "permission": []
+            }
+        ]
+    }
+
+@app.get("/api/config")
+def api_config():
+    return {
+        "status": "connected",
+        "backend": "ayat-personal-intelligence",
+        "version": "0.1.0"
+    }
+
+@app.post("/api/chat")
+@app.post("/v1/chat/completions")
+async def chat_completions(request: Request):
+    body = await request.json()
+    messages = body.get("messages", [])
+    user_msg = messages[-1].get("content", "Hello") if messages else "Hello"
+
+    reply = f"Namaste! AYAT here. I received: '{user_msg}'. All systems are running locally with zero additional cost."
+
+    # Check if streaming is requested
+    if body.get("stream", False):
+        async def event_generator():
+            chunk_data = {
+                "id": "chatcmpl-ayat",
+                "object": "chat.completion.chunk",
+                "choices": [{"index": 0, "delta": {"content": reply}, "finish_reason": "stop"}]
+            }
+            yield f"data: {json.dumps(chunk_data)}\n\n"
+            yield "data: [DONE]\n\n"
+        return StreamingResponse(event_generator(), media_type="text/event-stream")
+
+    return {
+        "id": "chatcmpl-ayat",
+        "object": "chat.completion",
+        "choices": [{
+            "index": 0,
+            "message": {
+                "role": "assistant",
+                "content": reply
+            },
+            "finish_reason": "stop"
+        }]
+    }
